@@ -1,14 +1,17 @@
 # Preliminary version of the basic usage howto.
 
 In Xcode:
+
 * Create workspace
 * Add new app project
 
 Outside Xcode:
+
 * Create Podfile with dependencies
 * Run `pod install`
 
 In Xcode:
+
 * Add Pods static library project to workspace
 * Change app's target configurations to be based on Pods/Pods.xcconfig
 
