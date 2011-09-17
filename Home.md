@@ -1,1 +1,1 @@
-Welcome to the cocoa-pods wiki!
+Welcome to the CocoaPods wiki!
