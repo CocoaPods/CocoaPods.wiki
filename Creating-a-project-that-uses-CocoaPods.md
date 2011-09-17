@@ -18,6 +18,7 @@ In Xcode:
   * build => add libPods.a to targets
 * Add libPods.a to: targets => build phases => link with libraries.
 * Change app's target configurations to be based on Pods/Pods.xcconfig
+* Where needed, add `#import "Pods/$LIBRARY_NAME.h"`
 
 Is that it?
 
