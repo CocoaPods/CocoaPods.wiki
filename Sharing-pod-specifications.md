@@ -1,3 +1,25 @@
+**_NOTE that as of yet pushing specs hasn't been implemented yet, you will have to perform the work manually for now._**
+
+In general
+==========
+
+CocoaPod uses git repositories with `.podspec` files as its database. In order
+to share your pod, its `.podspec` file will have to be added to such a repo.
+
+    $ pod repo add my-spec-repo http://github.com/my-account/spec-repo.git
+    $ pod push my-spec-repo
+
+This will:
+
+1. Validate the `.podspec` file.
+1. Update the clone of the local spec-repo called `my-spec-repo`.
+2. Add the `.podspec` file to the spec-repo, namespaced by name and version.
+3. Push the changes from the local spec-repo to its remote.
+
+
+With the world
+==============
+
 CocoaPods, itself, has a [spec-repo][master], called the `master` spec-repo.
 This repo is meant as a central public place for any open-source pod. All
 installations of CocoaPods will have a local clone of this repo.
