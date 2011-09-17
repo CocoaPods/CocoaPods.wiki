@@ -1,0 +1,19 @@
+    class IcePop < Pod::Spec
+      version    '1.0.0'                                                                  # 1
+      summary    'A library that retrieves the current price of your favorite ice cream.' # 2
+      author     'Eloy Durán' => 'eloy.de.enige@gmail.com'                                # 3
+      source     :git => 'https://github.com/alloy/ice-pop.git'                           # 4
+      dependency 'AsyncSocket', '~> 0.6'                                                  # 5
+    end
+
+1. The version of this pod.
+2. A short summary of this pod’s description.
+3. The author of this pod and his/her email address.
+4. Where to retrieve this pod’s source.
+5. Defines a dependency of the library itself, with a version requirement
+   of 0.6 trough 0.9.
+
+See the [example PodSpec file][example] for a full list of the available
+attributes and more detailed information. **_NOTE: At the moment this example is outdated._**
+
+[example]: cocoa-pods/blob/master/examples/PodSpec.podspec
