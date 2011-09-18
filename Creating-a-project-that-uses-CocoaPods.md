@@ -12,11 +12,12 @@ Outside Xcode:
 
 In Xcode:
 
-* Add Pods static library project to workspace
+* Add the `./Pods/Pods.xcodeproj` static library project to the workspace
 * Edit scheme:
   * Enable `Find Implicit Dependencies`
   * build => add libPods.a to targets
 * Add libPods.a to: targets => build phases => link with libraries.
+* Add the `./Pods/Pods.xcconfig` file to your app’s project
 * Change app's target configurations to be based on Pods/Pods.xcconfig
 * Where needed, add `#import "$LIBRARY_NAME.h"`, but `#import "Pods/$LIBRARY_NAME.h"` may be needed depending on your Xcode version and/or how you have set things up
 
