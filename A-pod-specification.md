@@ -13,7 +13,7 @@
 5. Defines a dependency of the library itself, with a version requirement
    of 0.6 trough 0.9.
 
-See the [existing specs] and the [example PodSpec file][example] for a full list of the available
+See the [existing specs][spec-repo] and the [example PodSpec file][example] for a full list of the available
 attributes and more detailed information. **_NOTE: At the moment this example is outdated._**
 
 [spec-repo]: https://github.com/alloy/cocoapods-specs
