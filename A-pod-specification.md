@@ -3,7 +3,7 @@
       summary    'A library that retrieves the current price of your favorite ice cream.' # 2
       author     'Eloy Durán' => 'eloy.de.enige@gmail.com'                                # 3
       source     :git => 'https://github.com/alloy/ice-pop.git', :tag => '0.4.2           # 4
-      dependency 'AsyncSocket', '~> 0.6'                                                  # 5
+      dependency 'JSONKit', '~> 1.4'                                                      # 5
     end
 
 1. The version of this pod.
