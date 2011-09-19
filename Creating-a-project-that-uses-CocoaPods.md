@@ -21,7 +21,7 @@ In Xcode:
   * Build => add libPods.a to targets. (_Note: this should not be necessary, however, in practice it seems most people do need to add it._)
 5. [Add libPods.a to: targets => build phases => link with libraries.][adding-build-target-dependencies]
 6. Add the `./Pods/Pods.xcconfig` file to your app’s project
-7. Change app's target configurations to be based on Pods/Pods.xcconfig
+7. [Change app's target configurations to be based on Pods/Pods.xcconfig.][basing-target-configurations-on-xcconfig] (Expand the ‘To add a new build configuration…’ section of the linked page for a howto.)
 
 
 ## FAQ
@@ -39,3 +39,4 @@ _There seem to be some issues with different Xcode versions (I still use 4.1) an
 [adding-projects-to-workspace]: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4/#adding_projects_to_a_workspace
 [configuring-project-scheme]: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4/#configuring_the_projects_scheme
 [adding-build-target-dependencies]: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4/#adding_build_target_dependencies
+[basing-target-configurations-on-xcconfig]: http://developer.apple.com/library/ios/documentation/ToolsLanguages/Conceptual/Xcode4UserGuide/Building/Building.html#//apple_ref/doc/uid/TP40010215-CH9-SW24
