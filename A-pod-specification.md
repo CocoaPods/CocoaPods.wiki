@@ -1,4 +1,4 @@
-    class IcePop < Pod::Spec
+    Pod::Spec.new do
       version    '1.0.0'                                                                  # 1
       summary    'A library that retrieves the current price of your favorite ice cream.' # 2
       author     'Eloy Durán' => 'eloy.de.enige@gmail.com'                                # 3
