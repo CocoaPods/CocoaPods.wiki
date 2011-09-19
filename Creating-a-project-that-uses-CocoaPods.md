@@ -1,27 +1,41 @@
+Largely based on: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4.
+
+TODO:
+
+* Add images for each step?
+
 # Preliminary version of the basic usage howto.
-
-In Xcode:
-
-* Create workspace
-* Add new app project
 
 Outside Xcode:
 
-* Create Podfile with dependencies
-* Run `pod install`
+1. Create Podfile with dependencies.
+2. Run `pod install`.
 
 In Xcode:
 
-* Add the `./Pods/Pods.xcodeproj` static library project to the workspace
-* Edit scheme:
-  * Enable `Find Implicit Dependencies`
-  * build => add libPods.a to targets
-* Add libPods.a to: targets => build phases => link with libraries.
-* Add the `./Pods/Pods.xcconfig` file to your app’s project
-* Change app's target configurations to be based on Pods/Pods.xcconfig
-* If you define your own User Header Search Paths setting, be sure to add `$(inherited)` to it, so the xcconfig's setting is not overwritten.
-* Where needed, add `#import "$LIBRARY_NAME.h"`, but `#import "Pods/$LIBRARY_NAME.h"` may be needed depending on your Xcode version and/or how you have set things up
+1. [Create workspace.][creating-a-workspace]
+2. [Add new app project.][adding-projects-to-workspace]
+3. [Add the `./Pods/Pods.xcodeproj` static library project to the workspace.][adding-projects-to-workspace]
+4. [Edit scheme][configuring-project-scheme]:
+  * Enable `Find Implicit Dependencies`.
+  * Build => add libPods.a to targets. (_Note: this should not be necessary, however, in practice it seems most people do need to add it._)
+5. [Add libPods.a to: targets => build phases => link with libraries.][adding-build-target-dependencies]
+6. Add the `./Pods/Pods.xcconfig` file to your app’s project
+7. Change app's target configurations to be based on Pods/Pods.xcconfig
 
-Is that it?
 
-Info: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4/
+## FAQ
+
+_“Cursing on Xcode one time a day keeps the doctor away.”_
+
+1. If something doesn’t seem to work, first of all ensure that you are not completely overriding any options set form the `Pods.xcconfig` file in your project’s build settings. To add values to options from your project’s build settings, prepend the value list with `$(inherited).
+
+2. If Xcode can’t find the headers of the dependencies, first make sure you are not completely overriding `User Header Search Paths` as instructed in FAQ #1.
+   If Xcode still can’t find them, as a last resort you can prepend your imports, e.g. `#import "Pods/SSZipArchive.h"`.
+
+_There seem to be some issues with different Xcode versions (I still use 4.1) and settings._ **_If you find other solutions please do add them here!_**
+
+[creating-a-workspace]: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4/#creating_a_workspace
+[adding-projects-to-workspace]: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4/#adding_projects_to_a_workspace
+[configuring-project-scheme]: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4/#configuring_the_projects_scheme
+[adding-build-target-dependencies]: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4/#adding_build_target_dependencies
