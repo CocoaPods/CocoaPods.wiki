@@ -33,7 +33,7 @@ _“Cursing on Xcode one time a day keeps the doctor away.”_
 2. If Xcode can’t find the headers of the dependencies, first make sure you are not completely overriding `User Header Search Paths` as instructed in FAQ #1.
    If Xcode still can’t find them, as a last resort you can prepend your imports, e.g. `#import "Pods/SSZipArchive.h"`.
 
-_There seem to be some issues with different Xcode versions (I still use 4.1) and settings._ **_If you find other solutions please do add them here!_**
+_There seem to be some issues with different Xcode versions (I still use 4.0.2) and settings._ **_If you find other solutions please do add them here!_**
 
 [creating-a-workspace]: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4/#creating_a_workspace
 [adding-projects-to-workspace]: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4/#adding_projects_to_a_workspace
