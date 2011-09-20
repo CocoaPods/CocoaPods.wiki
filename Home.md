@@ -1,1 +1,12 @@
 Welcome to the CocoaPods wiki!
+
+## Getting Started
+
+* [[Creating a project that uses CocoaPods]]
+* [[A pod specification]]
+* [[Sharing pod specifications]
+* [[Custom static library template]]
+
+## More resources
+
+* The [README](https://github.com/alloy/cocoapods#readme)
