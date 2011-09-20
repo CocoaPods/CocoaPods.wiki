@@ -4,7 +4,7 @@ Welcome to the CocoaPods wiki!
 
 * [[Creating a project that uses CocoaPods]]
 * [[A pod specification]]
-* [[Sharing pod specifications]
+* [[Sharing pod specifications]]
 * [[Custom static library template]]
 
 ## More resources
