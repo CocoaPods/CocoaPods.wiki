@@ -30,8 +30,10 @@ _“Cursing on Xcode one time a day keeps the doctor away.”_
 
 1. If something doesn’t seem to work, first of all ensure that you are not completely overriding any options set form the `Pods.xcconfig` file in your project’s build settings. To add values to options from your project’s build settings, prepend the value list with `$(inherited).
 
-2. If Xcode can’t find the headers of the dependencies, first make sure you are not completely overriding `User Header Search Paths` as instructed in FAQ #1.
-   If Xcode still can’t find them, as a last resort you can prepend your imports, e.g. `#import "Pods/SSZipArchive.h"`.
+2. If Xcode can’t find the headers of the dependencies:
+   * Make sure you are not completely overriding `User Header Search Paths` as instructed in FAQ #1.
+   * Sometimes Xcode doesn’t seem to build in the correct order. I have solved this a few times by first explicitly building the Pods library and then the app.
+   * If Xcode still can’t find them, as a last resort you can prepend your imports, e.g. `#import "Pods/SSZipArchive.h"`.
 
 _There seem to be some issues with different Xcode versions (I still use 4.0.2) and settings._ **_If you find other solutions please do add them here!_**
 
