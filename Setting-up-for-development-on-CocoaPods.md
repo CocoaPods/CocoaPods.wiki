@@ -9,7 +9,7 @@
         $ cd cocoapods
         $ git submodule update --init
 
-4. Verify that all specs pass.
+4. Verify that all specs pass. (See rake -T for other tasks.)
 
         $ rake spec
 
