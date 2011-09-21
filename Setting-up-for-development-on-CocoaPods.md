@@ -3,9 +3,11 @@
 
         $ sudo macgem install mac_bacon
 
-3. Create a clone of the CocoaPods source.
+3. Create a clone of the CocoaPods source and update the git submodules that are used in the integration spec.
 
         $ git clone git://github.com/alloy/cocoapods.git
+        $ cd cocoapods
+        $ git submodule update --init
 
 4. Verify that all specs pass.
 
