@@ -1,7 +1,8 @@
 1. Install [MacRuby version 0.10](http://www.macruby.org/files).
-2. Install the MacBacon gem, which is used to run the specs.
+2. Install the MacBacon gem, which is used to run the specs, and the Kicker gem which is used to run focussed tests:
 
         $ sudo macgem install mac_bacon
+        $ sudo gem install kicker
 
 3. Create a clone of the CocoaPods source and update the git submodules that are used in the integration spec.
 
@@ -13,4 +14,8 @@
 
         $ rake spec
 
-5. Create your patch and a pull request.
+5. Start kicker, which will run the specs relevant to the files you update:
+
+        $ kicker -c
+
+6. Create your patch and a pull request.
