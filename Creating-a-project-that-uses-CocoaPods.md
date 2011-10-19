@@ -22,7 +22,9 @@ In Xcode:
 5. [Add libPods.a to: targets => build phases => link with libraries.][adding-build-target-dependencies]
 6. Add the `./Pods/Pods.xcconfig` file to your app’s project
 7. [Change app's target configurations to be based on Pods/Pods.xcconfig.][basing-target-configurations-on-xcconfig] (Expand the ‘To add a new build configuration…’ section of the linked page for a howto.)
-
+8. In case any of the Pods have resources, those will have to be copied into the app bundle. For this, add a ‘Script build phase’ after all other build phases with the following:
+  * Shell: `/bin/sh`
+  * Script: `${SRCROOT}/Pods/PodsResources.sh`
 
 ## FAQ
 
