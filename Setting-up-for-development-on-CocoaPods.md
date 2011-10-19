@@ -19,3 +19,8 @@
         $ kicker -c
 
 6. Create your patch and a pull request.
+
+**IMPORTANT**
+
+* RVM is **not** supported by MacRuby. If, however, you do want to use that, then be sure to make use of `rvm use system`.
+* Use the system Ruby `rake`, **not** `macrake`.
