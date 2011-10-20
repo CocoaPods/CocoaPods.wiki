@@ -8,7 +8,7 @@ TODO:
 
 Outside Xcode:
 
-1. Create Podfile with dependencies.
+1. Create a [Podfile](A-Podfile) with dependencies.
 2. Run `pod install`.
 
 In Xcode:
