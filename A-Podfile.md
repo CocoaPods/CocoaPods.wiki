@@ -1,4 +1,4 @@
-A `Podfile` is the file that lists the dependencies of your application.
+A `Podfile` is the file that lists the dependencies of your application, which is usually located in the root of your project.
 
 It **has** to specify the platform and _can_ optionally specify that CocoaPods should generate a BridgeSupport metadata file (which is for scripting languages such as MacRuby, Nu, and JSCocoa).
 
