@@ -1,10 +1,10 @@
-    Pod::Spec.new do
-      version      '1.0.0'                                                                  # 1
-      summary      'A library that retrieves the current price of your favorite ice cream.' # 2
-      author       'Eloy Durán' => 'eloy.de.enige@gmail.com'                                # 3
-      source       :git => 'https://github.com/alloy/ice-pop.git', :tag => '0.4.2           # 4
-      source_files 'Classes', 'External/**/*.{h,m}'                                         # 5
-      dependency   'JSONKit', '~> 1.4'                                                      # 6
+    Pod::Spec.new do |s|
+      s.version      = '1.0.0'                                                                  # 1
+      s.summary      = 'A library that retrieves the current price of your favorite ice cream.' # 2
+      s.author       = 'Eloy Durán' => 'eloy.de.enige@gmail.com'                                # 3
+      s.source       = :git => 'https://github.com/alloy/ice-pop.git', :tag => '0.4.2           # 4
+      s.source_files = 'Classes', 'External/**/*.{h,m}'                                         # 5
+      s.dependency     'JSONKit', '~> 1.4'                                                      # 6
     end
 
 1. The version of this pod.
