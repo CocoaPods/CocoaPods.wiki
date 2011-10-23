@@ -18,7 +18,7 @@
 
         $ kicker -c
 
-6. Create your patch and a pull request.
+6. Create your patch, verify all specs still pass, and a pull request.
 
 **IMPORTANT**
 
