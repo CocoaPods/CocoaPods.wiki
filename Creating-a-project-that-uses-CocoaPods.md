@@ -1,39 +1,39 @@
 # Preliminary version of the basic usage howto.
 
-Outside Xcode:
-
 1. Create a [Podfile](A-Podfile) with dependencies.
-2. Run `pod install`.
+2. Run `pod install App.xcodeproj`, where `App.xcodeproj` is your Xcode project.
+3. Open `App.xcworkspace` and build away.
 
-In Xcode:
+# What this does
 
-1. [Create workspace.][creating-a-workspace]
-2. [Add new app project.][adding-projects-to-workspace]
-3. [Add the `./Pods/Pods.xcodeproj` static library project to the workspace.][adding-projects-to-workspace]
-4. [Edit scheme][configuring-project-scheme]:
-  * Enable `Find Implicit Dependencies`.
-  * Build => add libPods.a to targets. (_Note: this should not be necessary, however, in practice it seems most people do need to add it._)
-5. [Add libPods.a to: targets => build phases => link with libraries.][adding-build-target-dependencies]
-6. Add the `./Pods/Pods.xcconfig` file to your app’s project
-7. [Change app's target configurations to be based on Pods/Pods.xcconfig.][basing-target-configurations-on-xcconfig] (Expand the ‘To add a new build configuration…’ section of the linked page for a howto.)
-8. In case any of the Pods have resources, those will have to be copied into the app bundle. For this, add a ‘Script build phase’ after all other build phases with the following:
+In Xcode, it:
+
+1. [Creates or updates a workspace.][creating-a-workspace]
+2. [Adds your project to the workspace if needed.][adding-projects-to-workspace]
+3. [Adds the CocoaPods static library project to the workspace if needed.][adding-projects-to-workspace]
+4. [Adds libPods.a to: targets => build phases => link with libraries.][adding-build-target-dependencies]
+5. Adds the CocoaPods Xcode configuration file to your app’s project.
+6. [Changes your app's target configurations to be based on CocoaPods's.][basing-target-configurations-on-xcconfig] (Expand the ‘To add a new build configuration…’ section of the linked page for a howto.)
+7. Adds a build phase to copy resources from any pods you installed to your app bundle. i.e. a ‘Script build phase’ after all other build phases with the following:
   * Shell: `/bin/sh`
   * Script: `${SRCROOT}/Pods/PodsResources.sh`
 
+Note that steps 3 onwards are skipped if the CocoaPods static library is already in your project.
+
+This is largely based on http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4.
+
 ## FAQ
 
-_“Cursing on Xcode one time a day keeps the doctor away.”_
+_“A curse a day keeps the Xcode doctor away.”_
 
-1. If something doesn’t seem to work, first of all ensure that you are not completely overriding any options set form the `Pods.xcconfig` file in your project’s build settings. To add values to options from your project’s build settings, prepend the value list with `$(inherited).
+1. If something doesn’t seem to work, first of all ensure that you are not completely overriding any options set form the `Pods.xcconfig` file in your project’s build settings. To add values to options from your project’s build settings, prepend the value list with `$(inherited)`.
 
 2. If Xcode can’t find the headers of the dependencies:
    * Make sure you are not completely overriding `User Header Search Paths` as instructed in FAQ #1.
    * Sometimes Xcode doesn’t seem to build in the correct order. I have solved this a few times by first explicitly building the Pods library and then the app.
    * If Xcode still can’t find them, as a last resort you can prepend your imports, e.g. `#import "Pods/SSZipArchive.h"`.
 
-_There seem to be some issues with different Xcode versions (I still use 4.0.2) and settings._ **_If you find other solutions please do add them here!_**
-
-Largely based on: http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4.
+_Different Xcode versions can have various problems. Ask for help and tell us what version you're using._
 
 ## TODO:
 
