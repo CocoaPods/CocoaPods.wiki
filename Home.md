@@ -15,5 +15,6 @@ Welcome to the CocoaPods wiki!
 
 ## More resources
 
+* [[FAQ]]
 * [[Make your text editor recognize the CocoaPods files]]
 * The [README](https://github.com/alloy/cocoapods#readme)
