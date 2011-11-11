@@ -25,6 +25,8 @@ Definitely. There are several ways to do this. See the [documentation](https://g
 
 Well, they are indeed kept outside of your application project, but these projects are combined in ‘workspaces’, a new feature that was introduced in [Xcode 4](http://developer.apple.com/library/ios/#featuredarticles/XcodeConcepts/Concept-Workspace.html). A workspace allows you to combine multiple projects and use it as if it were one.
 
+A simple advantage example is that the dependencies won’t get your application’s prefix header and/or pre-processor definitions, which could potentially break the build. See [this article by Mike Nachbaur](http://nachbaur.com/blog/building-a-static-library-with-jenkins) for more information.
+
 Here’s an example of what it looks like, for your viewing pleasure:
 
 ![Overview of a typical CocoaPods supercharged workspace](https://img.skitch.com/20111110-n68913jgn1a2hycurxn65xmimy.jpg)
