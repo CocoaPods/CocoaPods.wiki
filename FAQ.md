@@ -62,6 +62,11 @@ If the repo is shared, you only have to do:
 Finally, once many people use it and we start to clearly see the way in which this could be improved (or maybe not at all), then we can easily add it because of our lean basis.
 
 
+### I hear ARC is all the rage, but that mixing code can be tricky. So can I use ARC and non-ARC apps and libraries together?
+
+Sure thing! First of all, because the Pods are in a separate project, it does not matter wether or not you application uses ARC. Second, the Pods project does not enable ARC by default, but any Pod that [specifies that it needs ARC in its podspec](https://github.com/alloy/cocoapods-specs/blob/master/MTZoomWindow/0.5/MTZoomWindow.podspec#L17) will get an extra compile option on its source files: `-fobjc-arc`. This will compile that specific file **only** with ARC support.
+
+
 ### I’m a developer and want to make my library available through CocoaPods. What do I do?
 
 1. Create [a podspec](https://github.com/alloy/cocoapods/wiki/A-pod-specification). CocoaPods can create a stub for you.
