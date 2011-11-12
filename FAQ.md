@@ -18,7 +18,7 @@ The reason is that we use the Cocoa NSDictionary API to read and write Xcode pro
 
 ### Can I install the bleeding edge version of a Pod?
 
-Definitely. There are several ways to do this. See the [documentation](https://github.com/alloy/cocoapods/blob/master/lib/cocoapods/podfile.rb#L82) and an [example Podfile](https://github.com/alloy/cocoapods/blob/master/examples/SSCatalog/Podfile) for more info.
+Definitely. There are several ways to do this. See the [documentation](https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/podfile.rb#L82) and an [example Podfile](https://github.com/CocoaPods/CocoaPods/blob/master/examples/SSCatalog/Podfile) for more info.
 
 
 ### I like to be able to browse the Pod’s source files in Xcode, why hide them outside of my project?
@@ -31,14 +31,14 @@ Here’s an example of what it looks like, for your viewing pleasure:
 
 ![Overview of a typical CocoaPods supercharged workspace](https://img.skitch.com/20111110-n68913jgn1a2hycurxn65xmimy.jpg)
 
-_Or try it yourself. This particular screenshot is taken from the ‘AFNetworking Mac Example’, which you can find in the [examples directory](https://github.com/alloy/cocoapods/tree/master/examples)._
+_Or try it yourself. This particular screenshot is taken from the ‘AFNetworking Mac Example’, which you can find in the [examples directory](https://github.com/CocoaPods/CocoaPods/tree/master/examples)._
 
 Finally, I have already heard from some people that this fits their company’s M.O., as they like to distribute their private libraries, to their clients, in the form of static libraries.
 
 
 ### Wouldn’t it be great if there were a website where I can go and, like, search for Pods?
 
-Bien sûr! In fact, several people are already working on this behind the scenes. It is planned to be up and running when we release [version 0.5.0](https://github.com/alloy/cocoapods/issues?milestone=5&state=open), together with proper guides.
+Bien sûr! In fact, several people are already working on this behind the scenes. It is planned to be up and running when we release [version 0.5.0](https://github.com/CocoaPods/CocoaPods/issues?milestone=5&state=open), together with proper guides.
 
 
 ### Great! But wouldn't it be great too if pod specs were distributed through this website, instead of through Git?
@@ -64,18 +64,18 @@ Finally, once many people use it and we start to clearly see the way in which th
 
 ### I hear ARC is all the rage, but that mixing code can be tricky. So can I use ARC and non-ARC apps and libraries together?
 
-Sure thing! First of all, because the Pods are in a separate project, it does not matter wether or not you application uses ARC. Second, the Pods project does not enable ARC by default, but any Pod that [specifies that it needs ARC in its podspec](https://github.com/alloy/cocoapods-specs/blob/master/MTZoomWindow/0.5/MTZoomWindow.podspec#L17) will get an extra compile option on its source files: `-fobjc-arc`. This will compile that specific file **only** with ARC support.
+Sure thing! First of all, because the Pods are in a separate project, it does not matter wether or not you application uses ARC. Second, the Pods project does not enable ARC by default, but any Pod that [specifies that it needs ARC in its podspec](https://github.com/CocoaPods/Specs/blob/master/MTZoomWindow/0.5/MTZoomWindow.podspec#L17) will get an extra compile option on its source files: `-fobjc-arc`. This will compile that specific file **only** with ARC support.
 
 
 ### I’m a developer and want to make my library available through CocoaPods. What do I do?
 
-1. Create [a podspec](https://github.com/alloy/cocoapods/wiki/A-pod-specification). CocoaPods can create a stub for you.
+1. Create [a podspec](https://github.com/CocoaPods/CocoaPods/wiki/A-pod-specification). CocoaPods can create a stub for you.
 
          $ pod spec create MyPod
          $ edit MyPod.podspec
          $ pod spec lint MyPod.podspec
 
-2. Once you've got it running [create a ticket](https://github.com/alloy/cocoapods/issues) and upload the Pod. If you're familiar with Git you can also fork the [CocoaPods specs repository](https://github.com/alloy/cocoapods-specs) and send a pull request. We really love contributions and we’ll give you push access to push new releases at your own leisure.
+2. Once you've got it running [create a ticket](https://github.com/CocoaPods/CocoaPods/issues) and upload the Pod. If you're familiar with Git you can also fork the [CocoaPods specs repository](https://github.com/CocoaPods/Specs) and send a pull request. We really love contributions and we’ll give you push access to push new releases at your own leisure.
 
 3. Pop the champagne.
 
@@ -84,4 +84,4 @@ Sure thing! First of all, because the Pods are in a separate project, it does no
 
 Right on!
 
-All CocoaPods development happens on GitHub, there is a repository for [CocoaPods](https://github.com/alloy/cocoapods) and one for the [CocoaPods specs](https://github.com/alloy/cocoapods-specs). Contributing patches or Pods is really easy and gratifying. You even get push access when one of your specs or patches is accepted.
+All CocoaPods development happens on GitHub, there is a repository for [CocoaPods](https://github.com/CocoaPods/CocoaPods) and one for the [CocoaPods specs](https://github.com/CocoaPods/Specs). Contributing patches or Pods is really easy and gratifying. You even get push access when one of your specs or patches is accepted.

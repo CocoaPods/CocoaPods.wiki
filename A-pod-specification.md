@@ -18,5 +18,5 @@
 See the [existing specs][spec-repo] and the [example PodSpec file][example] for a full list of the available
 attributes and more detailed information. **_NOTE: At the moment this full example is outdated._**
 
-[spec-repo]: https://github.com/alloy/cocoapods-specs
-[example]: cocoa-pods/blob/master/examples/PodSpec.podspec
+[spec-repo]: https://github.com/CocoaPods/Specs
+[example]: CocoaPods/blob/master/examples/PodSpec.podspec

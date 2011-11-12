@@ -17,4 +17,4 @@ Welcome to the CocoaPods wiki!
 
 * [[FAQ]]
 * [[Make your text editor recognize the CocoaPods files]]
-* The [README](https://github.com/alloy/cocoapods#readme)
+* The [README](https://github.com/CocoaPods/CocoaPods#readme)
