@@ -1,5 +1,5 @@
 1. Install [MacRuby version 0.10](http://www.macruby.org/files).
-2. Install the MacBacon gem, which is used to run the specs, and the Kicker gem which is used to run focussed tests:
+2. Install the MacBacon gem, which is used to run the specs, and the Kicker gem which is used to run focussed tests.
 
         $ sudo macgem install mac_bacon
         $ sudo gem install kicker
@@ -15,7 +15,7 @@
         $ rake spec
         $ rake build_examples
 
-5. Start kicker, which will run the specs relevant to the files you update:
+5. Start kicker, which will run the specs relevant to the files you update.
 
         $ kicker -c
 
