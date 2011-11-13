@@ -10,15 +10,16 @@
         $ cd CocoaPods
         $ git submodule update --init
 
-4. Verify that all specs pass. (See rake -T for other tasks.)
+4. Verify that all specs pass and all examples build. (See rake -T for other tasks.)
 
         $ rake spec
+        $ rake build_examples
 
 5. Start kicker, which will run the specs relevant to the files you update:
 
         $ kicker -c
 
-6. Create your patch, verify all specs still pass, and create a pull request.
+6. Create your patch, verify all specs still pass and examples still build, and create a pull request.
 
 **IMPORTANT**
 
