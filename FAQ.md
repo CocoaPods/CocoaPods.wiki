@@ -75,7 +75,7 @@ Sure thing! First of all, because the Pods are in a separate project, it does no
          $ edit MyPod.podspec
          $ pod spec lint MyPod.podspec
 
-2. Once you've got it running [create a ticket](https://github.com/CocoaPods/CocoaPods/issues) and upload the Pod. If you're familiar with Git you can also fork the [CocoaPods specs repository](https://github.com/CocoaPods/Specs) and send a pull request. We really love contributions and we’ll give you push access to push new releases at your own leisure.
+2. Once you've verified that the spec produces a usable result, by testing it out with your (example) application, [create a ticket](https://github.com/CocoaPods/CocoaPods/issues) and upload the Pod. If you're familiar with Git you can also fork the [CocoaPods specs repository](https://github.com/CocoaPods/Specs) and send a pull request. We really love contributions and we’ll give you push access to push new releases at your own leisure.
 
 3. Pop the champagne.
 
