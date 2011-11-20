@@ -33,6 +33,10 @@ _“A curse a day keeps the Xcode doctor away.”_
    * Sometimes Xcode doesn’t seem to build in the correct order. I have solved this a few times by first explicitly building the Pods library and then the app.
    * If Xcode still can’t find them, as a last resort you can prepend your imports, e.g. `#import "Pods/SSZipArchive.h"`.
 
+3. If you're getting errors about unrecognized C compiler command line options, e.g. `cc1obj: error: unrecognized command line option "-Wno-sign-conversion"`:
+   * Make sure your project build settings are [configured](https://img.skitch.com/20111120-brfn4mp8qwrju8w8325wphan9h.png) to use "Apple LLVM compiler" (clang)
+   * Are you setting the `CC`, `CPP` or `CXX` environment variable, e.g. in your `~/.profile`? This may interfere with the Xcode build process. Remove the environment variable from your `~/.profile`.
+
 _Different Xcode versions can have various problems. Ask for help and tell us what version you're using._
 
 ## TODO:
