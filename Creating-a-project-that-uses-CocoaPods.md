@@ -29,7 +29,7 @@ _“A curse a day keeps the Xcode doctor away.”_
 1. If something doesn’t seem to work, first of all ensure that you are not completely overriding any options set form the `Pods.xcconfig` file in your project’s build settings. To add values to options from your project’s build settings, prepend the value list with `$(inherited)`.
 
 2. If Xcode can’t find the headers of the dependencies:
-   * Check if the pod header files are correctly symlinked in `Pods/Headers`.
+   * Check if the pod header files are correctly symlinked in `Pods/Headers` and you are not overriding the `HEADER_SEARCH_PATHS` (see #1).
    * If Xcode still can’t find them, as a last resort you can prepend your imports, e.g. `#import "Pods/SSZipArchive.h"`.
 
 3. If you're getting errors about unrecognized C compiler command line options, e.g. `cc1obj: error: unrecognized command line option "-Wno-sign-conversion"`:
