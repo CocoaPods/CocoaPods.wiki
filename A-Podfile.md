@@ -15,4 +15,4 @@ dependency 'Objection'
 generate_bridge_support!
 ```
 
-For more (up-to-date) information see the [Podfile docs](http://rubydoc.info/gems/cocoapods/0.1.0/Pod/Podfile).
+For more (up-to-date) information see the [Podfile docs](http://rubydoc.info/gems/cocoapods/Pod/Podfile).
