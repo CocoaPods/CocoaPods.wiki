@@ -36,6 +36,12 @@ _“A curse a day keeps the Xcode doctor away.”_
    * Make sure your project build settings are [configured](https://img.skitch.com/20111120-brfn4mp8qwrju8w8325wphan9h.png) to use "Apple LLVM compiler" (clang)
    * Are you setting the `CC`, `CPP` or `CXX` environment variable, e.g. in your `~/.profile`? This may interfere with the Xcode build process. Remove the environment variable from your `~/.profile`.
 
+4. If XCode complains when linking, e.g. `Library not found for -lPods`, it doesn't detect the implicit dependencies:
+   * Go to Product > Edit Scheme
+   * Click on Build
+   * Add the `Pods` static library, and make sure it's at the top of the list
+   * Clean and build again
+
 _Different Xcode versions can have various problems. Ask for help and tell us what version you're using._
 
 ## TODO:
