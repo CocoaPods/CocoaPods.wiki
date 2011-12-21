@@ -19,4 +19,4 @@ See the [existing specs][spec-repo] and the [example PodSpec file][example] for 
 attributes and more detailed information. **_NOTE: At the moment this full example is outdated._**
 
 [spec-repo]: https://github.com/CocoaPods/Specs
-[example]: CocoaPods/blob/master/examples/PodSpec.podspec
+[example]: https://github.com/CocoaPods/CocoaPods/blob/master/examples/IdeasExample.podspec
