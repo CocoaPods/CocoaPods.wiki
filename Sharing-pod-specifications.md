@@ -36,6 +36,6 @@ Once you receive push acces, you will have to change your `master` spec-repo’s
 remote URL with:
 
     $ cd ~/.cocoapods/master
-    $ git set-url master git@github.com:CocoaPods/Specs.git
+    $ git remote set-url origin git@github.com:CocoaPods/Specs.git
 
 [master]: http://github.com/CocoaPods/Specs
