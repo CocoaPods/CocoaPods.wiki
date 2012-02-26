@@ -22,4 +22,32 @@ platform :ios, :deployment_target=>'4.0'
 
 If the deployment target requires it (< 4.3), armv6 will be added to ARCHS.
 
+## Multiple targets
+
+Sometimes you may want to specify different dependencies for different targets of your app. This can be done using target block in your podfile:
+
+```ruby
+dependency 'RestKit'
+
+target :debug do
+    dependency 'CocoaLumberjack'
+end
+
+target :test, :exclusive=>true do
+    dependency 'Kiwi'
+end
+```
+
+This file defines three targets:
+
+1. Main target which produces libPods.a. This target has only one dependency declared at the top level - RestKit;
+2. Target "debug" which produces libPods-debug.a. This target depends on libraries declared at the top level and inside target block - RestKit and CocoaLumberjack;
+3. Target "test" which produces libPods-test.a. This target is declared as exclusive, so it includes _only_ dependencies declared inside target block - Kiwi.
+
+Note, that cocoapods automatically links your app only with main target. For other targets you need:
+
+1. Add Pods/Pods-{target}.xcconfig to you project;
+2. Set up appropriate target to use this .xcconfig file;
+3. Link your target with libPods-{target}.a library.
+
 For more (up-to-date) information see the [Podfile docs](http://rubydoc.info/gems/cocoapods/Pod/Podfile).
