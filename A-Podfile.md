@@ -21,4 +21,5 @@ platform :ios, :deployment_target=>'4.0'
 ```
 
 If the deployment target requires it (< 4.3), armv6 will be added to ARCHS.
+
 For more (up-to-date) information see the [Podfile docs](http://rubydoc.info/gems/cocoapods/Pod/Podfile).
