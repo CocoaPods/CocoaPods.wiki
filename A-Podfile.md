@@ -44,9 +44,9 @@ This file defines three targets:
 2. Target "debug" which produces libPods-debug.a. This target depends on libraries declared at the top level and inside target block - RestKit and CocoaLumberjack;
 3. Target "test" which produces libPods-test.a. This target is declared as exclusive, so it includes _only_ dependencies declared inside target block - Kiwi.
 
-Note, that cocoapods automatically links your app only with main target. For other targets you need:
+Note, that cocoapods automatically links your app only with the main target. For other targets you need:
 
-1. Add Pods/Pods-{target}.xcconfig to you project;
+1. Add Pods/Pods-{target}.xcconfig to your project;
 2. Set up appropriate target to use this .xcconfig file;
 3. Link your target with libPods-{target}.a library.
 
