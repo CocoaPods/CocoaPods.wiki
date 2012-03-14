@@ -43,8 +43,7 @@ _“A curse a day keeps the Xcode doctor away.”_
    * Clean and build again
 
 5. During submit app for App Store, "Product" > "Archive" produce nothing on "Organizer"
-
-In XCode "Build Settings", find "Skip Install". Set the value for "Release" to "NO" on your application target. Build again and it should work. 
+    * In XCode "Build Settings", find "Skip Install". Set the value for "Release" to "NO" on your application target. Build again and it should work. 
 
 _Different Xcode versions can have various problems. Ask for help and tell us what version you're using._
 
