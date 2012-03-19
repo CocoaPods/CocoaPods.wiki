@@ -6,6 +6,16 @@
 
 2. Install the dependencies.
 
+      If you are using RVM:
+
+        $ echo "rvm use --create ruby-1.9.3-p125@cocoapods" > .rvmrc
+        $ echo ".rvmrc" >> .git/info/exclude
+        $ cd .. && cd -   # to reload rvm config. follow rvm instructions
+        $ gem install bundler # if it's not already installed into global gemset for selected ruby version
+        $ bundle install
+
+      Otherwise:
+
         $ sudo gem install bundler
         $ bundle install
 
