@@ -3,6 +3,7 @@ Welcome to the CocoaPods wiki!
 ## Getting Started
 
 * [[A Podfile]]
+* [[Modifying your CocoaPod Repository]]
 * [[Creating a project that uses CocoaPods]]
 * [[Dependency version workflow]]
 
