@@ -9,7 +9,7 @@ Welcome to the CocoaPods wiki!
 ## Advanced
 
 * [[A pod specification]]
-* [[Modifying your CocoaPod Repository]]
+* [[Changing your local CocoaPods for new versions]]
 * [[Sharing pod specifications]]
 * [[Custom static library template]]
 * [[Setting up for development on CocoaPods]]
