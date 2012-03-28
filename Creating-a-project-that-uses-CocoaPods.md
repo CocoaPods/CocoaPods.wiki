@@ -41,6 +41,7 @@ _“A curse a day keeps the Xcode doctor away.”_
    * Click on Build
    * Add the `Pods` static library, and make sure it's at the top of the list
    * Clean and build again
+   * If that doesn't work, verify that the source for the spec you are trying to include has been pulled from github. Do this by looking in &lt;Project Dir>/Pods/&lt;Name of spec you are trying to include>. If it is empty (it should not be), verify that the ~/.cocoapods/master/&lt;spec>/&lt;spec>.podspec has the correct git hub url in it.
 
 5. If you tried to submit app to App Store, and found that "Product" > "Archive" produce nothing in "Organizer":
     * In XCode "Build Settings", find "Skip Install". Set the value for "Release" to "NO" on your application target. Build again and it should work. 
