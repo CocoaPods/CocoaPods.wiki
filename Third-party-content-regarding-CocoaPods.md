@@ -11,4 +11,3 @@ These are lists of third-party content regarding CocoaPods. Feel free to add you
 ### Articles
 
 * i.ndigo on [Using CocoaPods for in-house components](http://i.ndigo.com.br/2012/04/using-cocoapods-for-in-house-components/)
-* [cocoapods.org search design](http://florianhanke.com/blog/2012/03/01/cocoapods-search-design.html)
