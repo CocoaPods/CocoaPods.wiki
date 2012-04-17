@@ -29,3 +29,17 @@
         $ kicker -c
 
 5. Create your patch, verify all specs still pass and examples still build, and create a pull request.
+
+## Using latest pod version
+
+If you would like to run latest pod command in terminal for you project. You could run it with full path, i.e.
+
+    $HOME/code/CocoaPods/bin/pod install
+
+For convenience you could add next alias to you .zshrc or .bashrc or somewhere else:
+
+    alias pod-dev='$HOME/code/CocoaPods/bin/pod'
+
+If you are using RVM and have specific gemset for cocoapods (i.e. with the same name) than you could use next alias:
+
+    alias pod-dev='rvm ruby-1.9.3-p125@cocoapods do $HOME/code/CocoaPods/bin/pod'
