@@ -17,7 +17,7 @@ generate_bridge_support!
 For iOS applications you can also set a deployment target, for example:
 
 ```ruby
-platform :ios, :deployment_target=>'4.0'
+platform :ios, :deployment_target => '4.0'
 ```
 
 If the deployment target requires it (< 4.3), armv6 will be added to ARCHS.
@@ -33,7 +33,7 @@ target :debug do
     dependency 'CocoaLumberjack'
 end
 
-target :test, :exclusive=>true do
+target :test, :exclusive => true do
     dependency 'Kiwi'
 end
 ```
