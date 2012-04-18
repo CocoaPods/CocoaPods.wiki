@@ -20,3 +20,4 @@ Welcome to the CocoaPods wiki!
 * [[Third-party content regarding CocoaPods]]
 * [[Make your text editor recognize the CocoaPods files]]
 * The [README](https://github.com/CocoaPods/CocoaPods#readme)
+* [Zsh autocomplete script](https://github.com/Tylerc230/oh-my-zsh/blob/master/plugins/pod/_pod) (soon to be integrated with oh-my-zsh)
