@@ -2,7 +2,6 @@
 
         $ git clone git://github.com/CocoaPods/CocoaPods.git
         $ cd CocoaPods
-        $ git submodule update --init
 
 2. Install the dependencies.
 
@@ -12,12 +11,12 @@
         $ echo ".rvmrc" >> .git/info/exclude
         $ cd .. && cd -   # to reload rvm config. follow rvm instructions
         $ gem install bundler # if it's not already installed into global gemset for selected ruby version
-        $ bundle install
+        $ rake bootstrap # init/update git submodules and install dependencies using this task
 
       Otherwise:
 
-        $ sudo gem install bundler
-        $ bundle install
+        $ sudo gem install bundler # if it's not already installed
+        $ rake bootstrap # init/update git submodules and install dependencies using this task
 
 3. Verify that all specs pass and all examples build. (See rake -T for other tasks.)
 
