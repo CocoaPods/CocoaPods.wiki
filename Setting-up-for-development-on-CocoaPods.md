@@ -1,9 +1,9 @@
-1. Create a clone of the CocoaPods source and update the git submodules that are used in the integration spec.
+1. Create a clone of the CocoaPods source.
 
         $ git clone git://github.com/CocoaPods/CocoaPods.git
         $ cd CocoaPods
 
-2. Install the dependencies.
+2. Update git submodules and install the dependencies.
 
       If you are using RVM:
 
