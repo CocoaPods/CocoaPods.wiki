@@ -11,11 +11,6 @@ Good first question. As a matter of fact we do.
 2. Improve library discoverability and engagement by providing an ecosystem that facilitates this.
 
 
-### Why is there a dependency on [MacRuby](https://github.com/MacRuby/MacRuby) and not, for example, MRI Ruby 1.8.7?
-
-The reason is that we use the Cocoa NSDictionary API to read and write Xcode projects, which are plists. While there do exist alternative libraries to read/write plists with MRI, I prefer to use the native API, which will ensure that we are compatible with any plist format changes in the future.
-
-
 ### Can I install the bleeding edge version of a Pod?
 
 Definitely. There are several ways to do this. See the [documentation](https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/podfile.rb#L82) and an [example Podfile](https://github.com/CocoaPods/CocoaPods/blob/master/examples/SSCatalog/Podfile) for more info.
