@@ -33,7 +33,7 @@ Finally, I have already heard from some people that this fits their company’s 
 
 ### Wouldn’t it be great if there were a website where I can go and, like, search for Pods?
 
-Bien sûr! In fact, several people are already working on this behind the scenes. It is planned to be up and running when we release [version 0.5.0](https://github.com/CocoaPods/CocoaPods/issues?milestone=5&state=open), together with proper guides.
+Bien sûr! [Here it is!](http://www.cocoapods.org/)
 
 
 ### Great! But wouldn't it be great too if pod specs were distributed through this website, instead of through Git?
