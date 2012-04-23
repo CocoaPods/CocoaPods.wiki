@@ -10,4 +10,6 @@ These are lists of third-party content regarding CocoaPods. Feel free to add you
 
 ### Articles
 
-* i.ndigo on [Using CocoaPods for in-house components](http://i.ndigo.com.br/2012/04/using-cocoapods-for-in-house-components/)
+* [Heroku: Building an iOS Photo-sharing and Geolocation Mobile Client and API](https://devcenter.heroku.com/articles/ios-photo-sharing-geo-location-service)
+* [Using CocoaPods for in-house components](http://i.ndigo.com.br/2012/04/using-cocoapods-for-in-house-components/)
+* [MacRuby, CocoaPods, 10.7, and XCode 4.3](http://mabblog.com/blog/2012/03/macruby-cocoapods-10-7-and-xcode-4-3/)
