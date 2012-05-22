@@ -2,7 +2,7 @@
       s.version      = '1.0.0'                                                                  # 1
       s.summary      = 'A library that retrieves the current price of your favorite ice cream.' # 2
       s.author       = 'Eloy Durán' => 'eloy.de.enige@gmail.com'                                # 3
-      s.source       = { :git => 'https://github.com/alloy/ice-pop.git', :tag => '0.4.2 }       # 4
+      s.source       = { :git => 'https://github.com/alloy/ice-pop.git', :tag => '0.4.2' }      # 4
       s.source_files = 'Classes', 'External/**/*.{h,m}'                                         # 5
       s.dependency     'JSONKit', '~> 1.4'                                                      # 6
     end
