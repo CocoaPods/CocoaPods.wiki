@@ -4,31 +4,6 @@ A specification can have subspecs. A subspec, in general, is a narrower specific
 
 For convenience a subspec inherits some attributes from its parent.
 
-### Example
-
-```ruby
-Pod::Spec.new do |s|
-  s.name          = 'ShareKit'
-  s.source_files  = 'Classes/ShareKit/{Configuration,Core,Customize UI,UI}/**/*.{h,m,c}', 'Classes/ShareKit/Sharers/Actions/**/*.{h,m,c}'
-  # ...
-
-  s.subspec 'Evernote' do |evernote|
-    evernote.source_files = 'Classes/ShareKit/Sharers/Services/Evernote/**/*.{h,m}'
-  end
-
-  s.subspec 'Facebook' do |facebook|
-    facebook.source_files   = 'Classes/ShareKit/Sharers/Services/Facebook/**/*.{h,m}'
-    facebook.compiler_flags = '-Wno-incomplete-implementation -Wno-protocol -Wno-missing-prototypes'
-    facebook.dependency 'Facebook-iOS-SDK'
-  end
-  # ...
-end
-```
-
-In a podfile `require ShareKit` result in the inclusion of the whole library, while `require ShareKit/Facebook` can be used if you are interested only in the Facebook sharer.
-
-
-
 ## Regular attributes
 
 Attribute              | Description 
@@ -38,10 +13,6 @@ summary                | A short description.
 description            | An optional longer description.
 homepage               | The homepage of the pod.
 preferred_dependency   | If a specification has incompatible subspecs it can opt in to inherit only one.
-
-
-
-
 
 ## Top level attributes
 
@@ -65,22 +36,6 @@ requires_arc           | If the Pod uses ARC.
 Attributes that are chained upstream with the value of the parent specs if any.
 These attributes support platform specific values.
 
-```ruby
-Pod::Spec.new do |s|
-  s.name         = 'libPusher'
-  s.version      = '1.3'
-  s.license      = 'MIT'
-  s.summary      = 'An Objective-C client for the Pusher.com service'
-  s.homepage     = 'https://github.com/lukeredpath/libPusher'
-  s.author       = 'Luke Redpath'
-  s.source       = { :git => 'git://github.com/lukeredpath/libPusher.git', :tag => 'v1.3' }
-  s.source_files = 'Library/*'
-  s.clean_paths  = ["Frameworks", "Functional Specs", "Sample", "Scripts", "Unit Tests", "*.xcodeproj", "*.xcworkspace"]
-  s.requires_arc = true
-  s.dependency 'SocketRocket', :git => "git://github.com/square/SocketRocket", :commit => "ec6c145f4a"
-end
-```
-
 Attribute                   | Description 
 --------------------------- | -------------
 source_files                | The source files of the library
@@ -97,24 +52,24 @@ dependency                  | any Pods that this Pod depends on
 
 Attributes that return the first value defined in the chain.
 
-Attribute                   | Example       | Comments
---------------------------- | ------------- | --------
-platform                    |
-deployment_target           |
+Attribute                   | Description 
+--------------------------- | -------------
+platform                    | If this Pod runs only on iOS or OS X, then specify the platform and the deployment target.
+deployment_target           | If this Pod runs on boths platforms, the deployment targets can be specified per platform. 
 
+## Aliases
 
-
-## Deprecated attributes
-
-- `authors` is aliased to `author`.
--  alias_method :resource=,    :resources=
--  alias_method :framework=,   :frameworks=
--  alias_method :library=,     :libraries=
+Attribute                   | Alias
+--------------------------- | -------------
+authors | author
+resource | resources
+framework | frameworks
+library | libraries
 
 ## Deprecated attributes
 
 Attribute           | Comment
 -------------       | -------------
-part_of_dependency  | Download only pods are deprecated use subspecs instead
-part_of             | Download only pods are deprecated use subspecs instead
-clean_paths         | All the files that are not used by CocoaPods are cleaned by default. Use `preserve_paths`
+part_of_dependency  | Download only pods are deprecated use subspecs instead.
+part_of             | Download only pods are deprecated use subspecs instead.
+clean_paths         | All the files that are not used by CocoaPods are cleaned by default. Use `preserve_paths`.
