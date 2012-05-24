@@ -74,9 +74,9 @@ deployment_target           | If this specification runs on both platforms, the 
 
 ## Aliases
 
-Attribute | Alias
---------- | -------------
-authors   | author
-resource  | resources
-framework | frameworks
-library   | libraries
+Attribute  | Alias
+---------  | -------------
+authors    | author
+resources  | resource
+frameworks | framework
+libraries  | library
