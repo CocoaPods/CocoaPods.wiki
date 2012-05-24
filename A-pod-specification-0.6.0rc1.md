@@ -32,28 +32,30 @@ license                | yes      | The license type, optionally the file or the
 source                 | yes      | The location from where the source should be retreived.
 version                | yes      | The version of the pod (see Semver).
 documentation          | no       | Any additional option to pass to appledoc.
-header_dir             | no       |
+header_dir             | no       | The directory where to store the headers files so they don't break includes.
 header_mappings_dir    | no       | If not provided the headers files are flattened. Otherwise the folder structure is preserved from this directory on.
-prefix_header_contents | no       |
-prefix_header_file     | no       |
+prefix_header_contents | no       | Any content to inject in the prefix header of the pod project.
+prefix_header_file     | no       | A file to inject in the prefix header of the pod project.
 requires_arc           | no       | If the Pod uses ARC.
 
 
 ## Chained attributes
 
-Attributes that are chained upstream with the value of the parent specs if any.
+Attributes that are chained upstream with the value of the parent specs if any. For example if a specification includes some `source_files` any of its subspecs will include those source files in addition to their source files.
+
+None of those attributes is strictly required, but a specification must at least have some of them.
 
 Attribute                   | Description 
 --------------------------- | -------------
-source_files                | The source files of the library
+source_files                | The source files of the specification.
 resources                   | A list of resources included with the Pod. These are copied into the target bundle with a build phase script.
-preserve_paths              | CocoaPods deletes all the unused files, this option can be used to specify some files that should not be deleted. 
+preserve_paths              | Any file that should not be cleaned (CocoaPods cleans all files by default).
 exclude_header_search_paths | Headers that should not be visible to the Pods project.
-frameworks                  | a list of frameworks that the application needs to link against for this Pod to work.
-libraries                   | a list of libraries that the application needs to link against for this Pod to work.
-xcconfig                    |
-compiler_flags              | a list of compiler flags to pass for the files of the specification.
-dependency                  | any Pods that this Pod depends on
+frameworks                  | A list of frameworks that the client application needs to link against.
+libraries                   | A list of libraries that the client application needs to link against.
+xcconfig                    | Any flag to add to final xcconfig file.
+compiler_flags              | A list of compiler flags to pass for the files of the specification.
+dependency                  | Any Pods that specification depends on.
 
 All of these attributes support platform specific values.
 
@@ -67,22 +69,14 @@ Attributes that return the first value defined in the chain.
 
 Attribute                   | Description 
 --------------------------- | -------------
-platform                    | If this Pod runs only on iOS or OS X, then specify the platform and the deployment target.
-deployment_target           | If this Pod runs on boths platforms, the deployment targets can be specified per platform. 
+platform                    | If the specification runs only on iOS or OS X, then specify the platform and the deployment target.
+deployment_target           | If this specification runs on both platforms, the deployment targets should be specified per platform. 
 
 ## Aliases
 
-Attribute                   | Alias
---------------------------- | -------------
-authors | author
-resource | resources
+Attribute | Alias
+--------- | -------------
+authors   | author
+resource  | resources
 framework | frameworks
-library | libraries
-
-## Deprecated attributes
-
-Attribute           | Comment
--------------       | -------------
-part_of_dependency  | Download only pods are deprecated use subspecs instead.
-part_of             | Download only pods are deprecated use subspecs instead.
-clean_paths         | All the files that are not used by CocoaPods are cleaned by default. Use `preserve_paths`.
+library   | libraries
