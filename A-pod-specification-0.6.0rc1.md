@@ -1,7 +1,33 @@
+## Subspecs
 
 A specification can have subspecs. A subspec, in general, is a narrower specification that describes a single component of the pod. A subspec in turn can have other subspecs. By default a specification inherits all its subspecs.
 
 For convenience a subspec inherits some attributes from its parent.
+
+### Example
+
+```ruby
+Pod::Spec.new do |s|
+  s.name          = 'ShareKit'
+  s.source_files  = 'Classes/ShareKit/{Configuration,Core,Customize UI,UI}/**/*.{h,m,c}', 'Classes/ShareKit/Sharers/Actions/**/*.{h,m,c}'
+  # ...
+
+  s.subspec 'Evernote' do |evernote|
+    evernote.source_files = 'Classes/ShareKit/Sharers/Services/Evernote/**/*.{h,m}'
+  end
+
+  s.subspec 'Facebook' do |facebook|
+    facebook.source_files   = 'Classes/ShareKit/Sharers/Services/Facebook/**/*.{h,m}'
+    facebook.compiler_flags = '-Wno-incomplete-implementation -Wno-protocol -Wno-missing-prototypes'
+    facebook.dependency 'Facebook-iOS-SDK'
+  end
+  # ...
+end
+```
+
+In a podfile `require ShareKit` result in the inclusion of the whole library, while `require ShareKit/Facebook` can be used if you are interested only in the Facebook sharer.
+
+
 
 ## Regular attributes
 
@@ -12,6 +38,8 @@ summary                | A short description
 description            | An optional longer description
 homepage               | The homepage of the pod
 preferred_dependency   | If a specification has incompatible subspecs it can opt in to inherit only one
+
+
 
 
 ## Top level attributes
@@ -37,7 +65,19 @@ Attributes that are chained upstream with the value of the parent specs if any.
 These attributes support platform specific values.
 
 ```ruby
-# TODO
+Pod::Spec.new do |s|
+  s.name         = 'libPusher'
+  s.version      = '1.3'
+  s.license      = 'MIT'
+  s.summary      = 'An Objective-C client for the Pusher.com service'
+  s.homepage     = 'https://github.com/lukeredpath/libPusher'
+  s.author       = 'Luke Redpath'
+  s.source       = { :git => 'git://github.com/lukeredpath/libPusher.git', :tag => 'v1.3' }
+  s.source_files = 'Library/*'
+  s.clean_paths  = ["Frameworks", "Functional Specs", "Sample", "Scripts", "Unit Tests", "*.xcodeproj", "*.xcworkspace"]
+  s.requires_arc = true
+  s.dependency 'SocketRocket', :git => "git://github.com/square/SocketRocket", :commit => "ec6c145f4a"
+end
 ```
 
 Attribute                   | Example       | Comments
@@ -77,4 +117,3 @@ Attribute           | Comment
 part_of_dependency  | Download only pods are deprecated use subspecs instead
 part_of             | Download only pods are deprecated use subspecs instead
 clean_paths         | All the files that are not used by CocoaPods are cleaned by default. Use `preserve_paths`
-
