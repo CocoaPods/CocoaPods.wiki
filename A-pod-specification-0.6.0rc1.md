@@ -77,14 +77,23 @@ All of these attributes support platform specific values.
 s.osx.source_files = 'MySuperNSTableView.{h,m}'
 s.ios.source_files = 'MySuperUITableView.{h,m}'
 ```
-## First defined attributes
+## Platform attributes
 
-Attributes that return the first value defined in the chain.
+If a specification supports iOS and OS X it possible to specify the deployment targets:
 
-Attribute                   | Description 
---------------------------- | -------------
-platform                    | If this specification runs on only one platform, the platform and the deployment target.
-deployment_target           | If this specification runs on both platforms, the deployment targets should be specified per platform. 
+````
+s.ios.deployment_target = '5.0'
+s.osx.deployment_target = '10.7'
+```
+
+On the other hand, if a specification only supports a platform it can specify with one of the following alternatives:
+
+````
+s.platform = :ios, '5.0'
+s.platform = :ios
+```
+
+**Note**: A subspec can restrict the platform of the parent specification. In this case it will be inherited by the parent specification only if the target of the podfile supports it. 
 
 ## Aliases
 
