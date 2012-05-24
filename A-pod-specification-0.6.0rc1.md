@@ -21,18 +21,19 @@ preferred_dependency   | no       | If a specification has subspecs which are in
 
 Attributes that represent the unique features of pod and can't be specified by subspecs.
 
-Attribute              | Description 
----------------------- | -------------
-authors                | The email and the name of the authors of the library.
-license                | The license type, optionally the file or the text can be specified.
-source                 | The location from where the source should be retreived. 
-version                | The version of the pod (see Semver).
-documentation          | Options to pass to appledoc
-header_dir             | I forgot :-)
-header_mappings_dir    | If not provided the headers files are flattened. Otherwise the folder structure is preserved from this directory on.
-prefix_header_contents | 
-prefix_header_file     |
-requires_arc           | If the Pod uses ARC.
+Attribute              | Required | Description
+---------------------- | -------- | -------------
+authors                | yes      | The email and the name of the authors of the library.
+license                | yes      | The license type, optionally the file or the text can be specified.
+source                 | yes      | The location from where the source should be retreived.
+version                | yes      | The version of the pod (see Semver).
+documentation          | no       | Any additional option to pass to appledoc.
+header_dir             | no       |
+header_mappings_dir    | no       | If not provided the headers files are flattened. Otherwise the folder structure is preserved from this directory on.
+prefix_header_contents | no       |
+prefix_header_file     | no       |
+requires_arc           | no       | If the Pod uses ARC.
+
 
 ## Chained attributes
 
