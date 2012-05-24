@@ -11,7 +11,26 @@ dependency 'ShareKit/Twitter'
 
 It is also important to note that for convenience, a subspec inherits some attributes from its parent. For example source files, libraries and dependencies common to all the subspecs of a specification. CocoaPods is smart enough to resolve any issue related to duplicates... so in the end it just works.
 
-## Regular attributes
+If a specification doesn't want to inherit all its subspecs it can specify a preferred dependency:
+
+```
+Pod::Spec.new do |s|
+  s.name = 'RestKit'
+  s.preferred_dependency = 'JSON'
+  ...
+
+  s.subspec 'JSON' do |js|
+    js.dependency 'RestKit/ObjectMapping/JSON'
+    js.dependency 'RestKit/ObjectMapping/CoreData'
+    js.dependency 'RestKit/UI'
+  end
+
+  s.subspec 'XML' do |xs|
+  ...
+  end
+  ...
+end
+```
 
 Attribute              | Required | Description
 ---------------------- | -------- | -------------
