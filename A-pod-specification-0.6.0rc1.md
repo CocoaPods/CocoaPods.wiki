@@ -6,13 +6,16 @@ For convenience a subspec inherits some attributes from its parent.
 
 ## Regular attributes
 
-Attribute              | Description 
----------------------- | -------------
-name                   | The name of the pod or of the subspec.
-summary                | A short description.
-description            | An optional longer description.
-homepage               | The homepage of the pod.
-preferred_dependency   | If a specification has incompatible subspecs it can opt in to inherit only one.
+Attribute              | Required | Description
+---------------------- | -------- | -------------
+name                   | yes      | The name of the pod or of the subspec.
+homepage               | yes      | The homepage of the pod.
+summary                | yes      | A short description.
+description            | no       | An optional longer description.
+preferred_dependency   | no       | If a specification has subspecs which are incompatible among them it can opt in to inherit only one.
+
+
+
 
 ## Top level attributes
 
