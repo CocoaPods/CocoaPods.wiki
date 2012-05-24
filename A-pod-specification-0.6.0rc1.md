@@ -2,14 +2,14 @@
 
 Some libraries are big and encompass multiple modules. To avoid bloating clients it is possible to specify subspecs within pods. A subspec, in general, is a narrower specification that describes a single component of the parent specification.
 
-For example lets consider the `ShareKit` pod. ShareKit has 12 sharers at the time of writing (Evernote, Facebook ... Vkontakte). To include the whole library it is just possible to specify `dependency 'ShareKit'` in a `Podfile`. On the hand if an application only wishes to include sharers for Facebook and Twitter it can just specify in its podfile:
+For example lets consider the [ShareKit](https://github.com/ShareKit/ShareKit) pod. ShareKit has 12 sharers at the time of writing (Evernote, Facebook ... Vkontakte). To include the whole library it is just possible to specify `dependency 'ShareKit'` in [[a Podfile]]. On the hand if an application only wishes to include sharers for Facebook and Twitter it can just specify in its podfile:
 
 ```
 dependency 'ShareKit/Facebook'
 dependency 'ShareKit/Twitter'
 ```
 
-It is also important to note that for convenience a subspec inherits some attributes from its parent. For example source files, libraries and dependencies common to all the subspecs of a specification. CocoaPods is smart enough to resolve any issue related to duplicates... so in the end it just works.
+It is also important to note that for convenience, a subspec inherits some attributes from its parent. For example source files, libraries and dependencies common to all the subspecs of a specification. CocoaPods is smart enough to resolve any issue related to duplicates... so in the end it just works.
 
 ## Regular attributes
 
@@ -42,7 +42,6 @@ requires_arc           | no       | If the Pod uses ARC.
 ## Chained attributes
 
 Attributes that are chained upstream with the value of the parent specs if any.
-These attributes support platform specific values.
 
 Attribute                   | Description 
 --------------------------- | -------------
@@ -56,6 +55,12 @@ xcconfig                    |
 compiler_flags              | a list of compiler flags to pass for the files of the specification.
 dependency                  | any Pods that this Pod depends on
 
+All of these attributes support platform specific values.
+
+```
+s.osx.source_files = 'MySuperNSTableView.{h,m}'
+s.ios.source_files = 'MySuperUITableView.{h,m}'
+```
 ## First defined attributes
 
 Attributes that return the first value defined in the chain.
