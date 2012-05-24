@@ -33,11 +33,12 @@ In a podfile `require ShareKit` result in the inclusion of the whole library, wh
 
 Attribute              | Description 
 ---------------------- | -------------
-name                   | The name of the pod or of the subspec
-summary                | A short description
-description            | An optional longer description
-homepage               | The homepage of the pod
-preferred_dependency   | If a specification has incompatible subspecs it can opt in to inherit only one
+name                   | The name of the pod or of the subspec.
+summary                | A short description.
+description            | An optional longer description.
+homepage               | The homepage of the pod.
+preferred_dependency   | If a specification has incompatible subspecs it can opt in to inherit only one.
+
 
 
 
@@ -48,16 +49,16 @@ Attributes that represent the unique features of pod and can't be specified by s
 
 Attribute              | Description 
 ---------------------- | -------------
-authors                |
-license                |
-source                 |
-version                |
-documentation          |
-header_dir             |
-header_mappings_dir    |
-prefix_header_contents |
+authors                | The email and the name of the authors of the library.
+license                | The license type, optionally the file or the text can be specified.
+source                 | The location from where the source should be retreived. 
+version                | The version of the pod (see Semver).
+documentation          | Options to pass to appledoc
+header_dir             | I forgot :-)
+header_mappings_dir    | If not provided the headers files are flattened. Otherwise the folder structure is preserved from this directory on.
+prefix_header_contents | 
 prefix_header_file     |
-requires_arc           |
+requires_arc           | If the Pod uses ARC.
 
 ## Chained attributes
 
@@ -80,24 +81,24 @@ Pod::Spec.new do |s|
 end
 ```
 
-Attribute                   | Example       | Comments
-----------------------      | ------------- | --------
-source_files                |
-resources                   |
-preserve_paths              |
-exclude_header_search_paths |
-frameworks                  |
-libraries                   |
+Attribute                   | Description 
+--------------------------- | -------------
+source_files                | The source files of the library
+resources                   | A list of resources included with the Pod. These are copied into the target bundle with a build phase script.
+preserve_paths              | CocoaPods deletes all the unused files, this option can be used to specify some files that should not be deleted. 
+exclude_header_search_paths | Headers that should not be visible to the Pods project.
+frameworks                  | a list of frameworks that the application needs to link against for this Pod to work.
+libraries                   | a list of libraries that the application needs to link against for this Pod to work.
 xcconfig                    |
-compiler_flags              |
-dependency                  |
+compiler_flags              | a list of compiler flags to pass for the files of the specification.
+dependency                  | any Pods that this Pod depends on
 
 ## First defined attributes
 
 Attributes that return the first value defined in the chain.
 
 Attribute                   | Example       | Comments
-----------------------      | ------------- | --------
+--------------------------- | ------------- | --------
 platform                    |
 deployment_target           |
 
