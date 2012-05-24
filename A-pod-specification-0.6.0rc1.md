@@ -15,10 +15,6 @@ It is also important to note that for convenience, a subspec inherits some attri
 
 Attribute              | Required | Description
 ---------------------- | -------- | -------------
-name                   | yes      | The name of the pod or of the subspec.
-homepage               | yes      | The homepage of the pod.
-summary                | yes      | A short description.
-description            | no       | An optional longer description.
 preferred_dependency   | no       | If a specification has subspecs which are incompatible among them it can opt in to inherit only one.
 
 ## Top level attributes
@@ -27,17 +23,20 @@ Attributes that represent the unique features of pod and can't be specified by s
 
 Attribute              | Required | Description
 ---------------------- | -------- | -------------
+name                   | yes      | The name of the pod or of the subspec.
+version                | yes      | The version of the pod (see Semver).
 authors                | yes      | The email and the name of the authors of the library.
 license                | yes      | The license type, optionally the file or the text can be specified.
-source                 | yes      | The location from where the source should be retreived.
-version                | yes      | The version of the pod (see Semver).
+homepage               | yes      | The homepage of the pod.
+summary                | yes      | A short description.
+description            | no       | An optional longer description.
 documentation          | no       | Any additional option to pass to appledoc.
+source                 | yes      | The location from where the source should be retreived.
 header_dir             | no       | The directory where to store the headers files so they don't break includes.
 header_mappings_dir    | no       | If not provided the headers files are flattened. Otherwise the folder structure is preserved from this directory on.
 prefix_header_contents | no       | Any content to inject in the prefix header of the pod project.
 prefix_header_file     | no       | A file to inject in the prefix header of the pod project.
 requires_arc           | no       | If the Pod uses ARC.
-
 
 ## Chained attributes
 
