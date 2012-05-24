@@ -8,10 +8,10 @@ Welcome to the CocoaPods wiki!
 
 ## Advanced
 
+* [[Using the bleeding edge version of CocoaPods]]
 * [[A pod specification]]
 * [[Changing your local CocoaPods for new versions]]
 * [[Sharing pod specifications]]
-* [[Custom static library template]]
 * [[Setting up for development on CocoaPods]]
 
 ## More resources
