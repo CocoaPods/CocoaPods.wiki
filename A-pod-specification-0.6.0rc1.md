@@ -32,10 +32,6 @@ Pod::Spec.new do |s|
 end
 ```
 
-Attribute              | Required | Description
----------------------- | -------- | -------------
-preferred_dependency   | no       | If a specification has subspecs which are incompatible among them it can opt in to inherit only one.
-
 ## Top level attributes
 
 Attributes that represent the unique features of pod and can't be specified by subspecs.
