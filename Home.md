@@ -15,7 +15,7 @@ Welcome to the CocoaPods wiki!
 * [[Setting up for development on CocoaPods]]
 
 ## More resources
-
+* [[0.6.0rc1 Documentation]]
 * [[FAQ]]
 * [[Third-party content regarding CocoaPods]]
 * [[Make your text editor recognize the CocoaPods files]]
