@@ -48,7 +48,7 @@ None of those attributes is strictly required, but a specification must at least
 Attribute                   | Description 
 --------------------------- | -------------
 source_files                | The source files of the specification.
-resources                   | A list of resources included with the Pod. These are copied into the target bundle with a build phase script.
+resources                   | A list of resources. These are copied into the target bundle with a build phase script.
 preserve_paths              | Any file that should not be cleaned (CocoaPods cleans all files by default).
 exclude_header_search_paths | Headers that should not be visible to the Pods project.
 frameworks                  | A list of frameworks that the client application needs to link against.
@@ -69,7 +69,7 @@ Attributes that return the first value defined in the chain.
 
 Attribute                   | Description 
 --------------------------- | -------------
-platform                    | If the specification runs only on iOS or OS X, then specify the platform and the deployment target.
+platform                    | If this specification runs on only one platform, the platform and the deployment target.
 deployment_target           | If this specification runs on both platforms, the deployment targets should be specified per platform. 
 
 ## Aliases
