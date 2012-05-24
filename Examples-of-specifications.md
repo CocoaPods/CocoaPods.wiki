@@ -36,3 +36,5 @@ Pod::Spec.new do |s|
   # ...
 end
 ```
+
+In a podfile `require ShareKit` result in the inclusion of the whole library, while `require ShareKit/Facebook` can be used if you are interested only in the Facebook sharer.
