@@ -1,8 +1,15 @@
 ## Subspecs
 
-A specification can have subspecs. A subspec, in general, is a narrower specification that describes a single component of the pod. A subspec in turn can have other subspecs. By default a specification inherits all its subspecs.
+Some libraries are big and encompass multiple modules. To avoid bloating clients it is possible to specify subspecs within pods. A subspec, in general, is a narrower specification that describes a single component of the parent specification.
 
-For convenience a subspec inherits some attributes from its parent.
+For example lets consider the `ShareKit` pod. ShareKit has 12 sharers at the time of writing (Evernote, Facebook ... Vkontakte). To include the whole library it is just possible to specify `dependency 'ShareKit'` in a `Podfile`. On the hand if an application only wishes to include sharers for Facebook and Twitter it can just specify in its podfile:
+
+```
+dependency 'ShareKit/Facebook'
+dependency 'ShareKit/Twitter'
+```
+
+It is also important to note that for convenience a subspec inherits some attributes from its parent. For example source files, libraries and dependencies common to all the subspecs of a specification. CocoaPods is smart enough to resolve any issue related to duplicates... so in the end it just works.
 
 ## Regular attributes
 
