@@ -50,3 +50,7 @@ Other advanced aliases:
         alias pod-dev='COCOA_PODS_ENV=development ~/Documents/GitHub/CocoaPods/bin/pod'
 
     _Note: The no-color option is not supported in this environment._  
+
+## Release process
+
+For information on which branch to use and when a new release should be made see the [[Release process]] page.
