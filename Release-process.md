@@ -19,4 +19,4 @@ This branch is where all work for the next release should be merged. These shoul
 
 ### ‘feature’ branches
 
-For a not so small feature a separate branch should be created, named after the feature. This branch should branch-off from the ‘develop’ branch, to which it eventually will be merged.
+For a ‘not so small feature’ a separate branch should be created, named after the feature. This branch should branch-off from the ‘develop’ branch, to which it eventually will be merged.
