@@ -13,6 +13,7 @@ Welcome to the CocoaPods wiki!
 * [[Changing your local CocoaPods for new versions]]
 * [[Sharing pod specifications]]
 * [[Setting up for development on CocoaPods]]
+* [[Release process]]
 
 ## More resources
 * [[0.6.0rc1 Documentation]]
