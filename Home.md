@@ -8,10 +8,22 @@ Welcome to the CocoaPods wiki!
 
 ## Advanced
 
+### Specifications
 * [[A pod specification]]
-* [[Dependency declaration options]]
+* [[The podspec format]]
+* [[Examples of specifications]]
+* [[Specification deprecated attributes]]
 * [[Changing your local CocoaPods for new versions]]
 * [[Sharing pod specifications]]
+
+### Podfile
+
+* [[Dependency declaration options]]
+
+## Ancillary Features
+
+* [[Documentation]]
+* [[Acknowledgements]]
 
 ## Development
 
