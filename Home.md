@@ -8,10 +8,14 @@ Welcome to the CocoaPods wiki!
 
 ## Advanced
 
-* [[Using the bleeding edge version of CocoaPods]]
 * [[A pod specification]]
+* [[Dependency declaration options]]
 * [[Changing your local CocoaPods for new versions]]
 * [[Sharing pod specifications]]
+
+## Development
+
+* [[Using the bleeding edge version of CocoaPods]]
 * [[Setting up for development on CocoaPods]]
 * [[Release process]]
 
