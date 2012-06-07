@@ -47,10 +47,10 @@ This file defines three targets:
 
 Note, that cocoapods automatically links every target in the podfile with your project. For this reason the names of the targets should match. If for any reason you want to specify a target in your podfile with a different name, you can set the `link_with` attribute:
 
-````
+```ruby
 target :test, :exclusive => true do
     link_with 'MyAppTests'
 end
-````
+```
 
 For more (up-to-date) information see the [Podfile docs](http://rubydoc.info/gems/cocoapods/Pod/Podfile).
