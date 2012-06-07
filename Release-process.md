@@ -5,7 +5,7 @@ We should strive for a fast release cycle, following [‘semantic versioning’]
 * After every ‘session’ of bug fixes. This should increase the ‘patch’ version: `x.x.PATCH`
 * After every ‘session’ of feature additions. This should increase the ‘minor’ version and set the patch version to zero: `x.MINOR.0`
 
-A ‘session’ is generally an evening/day worth of work, unless discussed otherwise.
+A ‘session’ is generally an evening/day worth of work pushed to the develop branch, unless discussed otherwise.
 
 # Where the work should occur
 
