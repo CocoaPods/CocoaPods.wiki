@@ -36,7 +36,7 @@ _“A curse a day keeps the Xcode doctor away.”_
    * Make sure your project build settings are [configured](https://img.skitch.com/20111120-brfn4mp8qwrju8w8325wphan9h.png) to use "Apple LLVM compiler" (clang)
    * Are you setting the `CC`, `CPP` or `CXX` environment variable, e.g. in your `~/.profile`? This may interfere with the Xcode build process. Remove the environment variable from your `~/.profile`.
 
-4. If XCode complains when linking, e.g. `Library not found for -lPods`, it doesn't detect the implicit dependencies:
+4. If Xcode complains when linking, e.g. `Library not found for -lPods`, it doesn't detect the implicit dependencies:
    * Go to Product > Edit Scheme
    * Click on Build
    * Add the `Pods` static library, and make sure it's at the top of the list
@@ -44,10 +44,10 @@ _“A curse a day keeps the Xcode doctor away.”_
    * If that doesn't work, verify that the source for the spec you are trying to include has been pulled from github. Do this by looking in &lt;Project Dir>/Pods/&lt;Name of spec you are trying to include>. If it is empty (it should not be), verify that the ~/.cocoapods/master/&lt;spec>/&lt;spec>.podspec has the correct git hub url in it.
    * If still doesn't work, check your XCode build locations settings. Go to Preferences -> Locations -> Derived Data -> Advanced and set build location to "Relative to Workspace".
 
-![XCode build location settings](https://img.skitch.com/20120426-chmda3m5suhcfrhjge6brjhesk.png)
+![Xcode build location settings](https://img.skitch.com/20120426-chmda3m5suhcfrhjge6brjhesk.png)
 
 5. If you tried to submit app to App Store, and found that "Product" > "Archive" produce nothing in "Organizer":
-    * In XCode "Build Settings", find "Skip Install". Set the value for "Release" to "NO" on your application target. Build again and it should work. 
+    * In Xcode "Build Settings", find "Skip Install". Set the value for "Release" to "NO" on your application target. Build again and it should work. 
 
 _Different Xcode versions can have various problems. Ask for help and tell us what version you're using._
 
