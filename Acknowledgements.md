@@ -51,9 +51,8 @@ If you are using the generated `plist` in your settings bundle you might want to
 
 ```ruby
 post_install do | installer |
-  require 'ftools'
-  File.copy('Pods/Pods-Acknowledgements.plist', 'Resources/Settings.bundle/Acknowledgements.plist')
+  require 'fileutils'
+  FileUtils.copy('Pods/Pods-Acknowledgements.plist', 'Resources/Settings.bundle/Acknowledgements.plist')
 end
 ```
-
 
