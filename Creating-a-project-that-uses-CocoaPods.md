@@ -1,7 +1,7 @@
 # Preliminary version of the basic usage howto.
 
 1. Create a [Podfile](A-Podfile) with dependencies.
-2. Run `pod install App.xcodeproj`, where `App.xcodeproj` is your Xcode project.
+2. Run `pod install`.
 3. Open `App.xcworkspace` and build away.
 
 # What this does
