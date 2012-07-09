@@ -7,14 +7,14 @@ latest version of a Pod. If this is the case, simply omit the version
 requirements.
 
 ```
-  dependency 'SSZipArchive'
+  pod 'SSZipArchive'
 ```
 
 Later on in the project you may want to freeze to a specific version of a
 Pod, in which case you can specify that version number.
 
 ```
-  dependency 'Objection', '0.9'
+  pod 'Objection', '0.9'
 ```
 
 Besides no version, or a specific one, it is also possible to use operators:
@@ -47,13 +47,13 @@ dependency declaration.
 To use the `master` branch of the repo:
 
 ```
-  dependency 'TTTFormatterKit', :git => 'https://github.com/gowalla/AFNetworking.git'
+  pod 'TTTFormatterKit', :git => 'https://github.com/gowalla/AFNetworking.git'
 ```
 
 Or specify a commit:
 
 ```
-  dependency 'TTTFormatterKit', :git => 'https://github.com/gowalla/AFNetworking.git', :commit => '082f8319af'
+  pod 'TTTFormatterKit', :git => 'https://github.com/gowalla/AFNetworking.git', :commit => '082f8319af'
 ```
 
 It is important to note, though, that this means that the version will
@@ -71,7 +71,7 @@ If a podspec is available from another source outside of the library’s
 repo. Consider, for instance, a podpsec available via HTTP:
 
 ```
-  dependency 'JSONKit', :podspec => 'https://raw.github.com/gist/1346394/1d26570f68ca27377a27430c65841a0880395d72/JSONKit.podspec'
+  pod 'JSONKit', :podspec => 'https://raw.github.com/gist/1346394/1d26570f68ca27377a27430c65841a0880395d72/JSONKit.podspec'
 ```
 
 ### For a library without any available podspec
@@ -85,7 +85,7 @@ Pod::Specification is yielded to the block. This is the same class which
 is normally used to specify a Pod.
 
 ```
-  dependency do |spec|
+  pod do |spec|
     spec.name         = 'JSONKit'
     spec.version      = '1.4'
     spec.source       = { :git => 'https://github.com/johnezang/JSONKit.git', :tag => 'v1.4' }
