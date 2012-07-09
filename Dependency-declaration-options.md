@@ -68,7 +68,7 @@ use one of the approaches outlined in the sections below.
 ### From a podspec outside a spec repo, for a library without podspec.
 
 If a podspec is available from another source outside of the library’s
-repo. Consider, for instance, a podpsec available via HTTP:
+repo. Consider, for instance, a podspec available via HTTP:
 
 ```
   pod 'JSONKit', :podspec => 'https://raw.github.com/gist/1346394/1d26570f68ca27377a27430c65841a0880395d72/JSONKit.podspec'
