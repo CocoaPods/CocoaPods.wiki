@@ -47,7 +47,7 @@ Other advanced aliases:
 
 - If you are using RVM and have specific gemset for cocoapods (i.e. with the same name) than you could use next alias:
 
-        alias pod-dev='rvm ruby-1.9.3-p125@cocoapods do $HOME/code/CocoaPods/bin/pod'
+        alias pod-dev='rvm ruby-1.9.3-p194@cocoapods do $HOME/code/CocoaPods/bin/pod'
 
 - If you want to autoload [Pry](https://github.com/pry/pry) and the [Awesome Print](https://github.com/michaeldv/awesome_print) gems set the ```COCOA_PODS_ENV``` environment variable to ```development```. This can be done with an alias like:
 
