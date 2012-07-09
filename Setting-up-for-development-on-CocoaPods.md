@@ -2,20 +2,24 @@
 
         $ git clone git://github.com/CocoaPods/CocoaPods.git
         $ cd CocoaPods
+        $ git checkout develop
+
+See [release process](Release-process).
 
 2. Update git submodules and install the dependencies.
 
       If you are using RVM:
 
-        $ echo "rvm use --create ruby-1.9.3-p125@cocoapods" > .rvmrc
+        $ echo "rvm use --create ruby-1.9.3-p194@cocoapods" > .rvmrc
         $ echo ".rvmrc" >> .git/info/exclude
         $ cd .. && cd -   # to reload rvm config. follow rvm instructions
-        $ gem install bundler # if it's not already installed into global gemset for selected ruby version
+        $ bundle install
         $ rake bootstrap # init/update git submodules and install dependencies using this task
 
       Otherwise:
 
         $ sudo gem install bundler # if it's not already installed
+        $ bundle install
         $ rake bootstrap # init/update git submodules and install dependencies using this task
 
 3. Verify that all specs pass and all examples build. (See rake -T for other tasks.)
