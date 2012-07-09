@@ -4,7 +4,7 @@
         $ cd CocoaPods
         $ git checkout develop
 
-See [release process](Release-process).
+      See [release process](Release-process).
 
 2. Update git submodules and install the dependencies.
 
