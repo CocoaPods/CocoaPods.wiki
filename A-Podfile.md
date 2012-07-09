@@ -7,10 +7,10 @@ An example:
 ```ruby
 platform :ios
 
-dependency 'SSToolkit'
-dependency 'AFNetworking', '>= 0.5.1'
-dependency 'CocoaLumberjack'
-dependency 'Objection'
+pod 'SSToolkit'
+pod 'AFNetworking', '>= 0.5.1'
+pod 'CocoaLumberjack'
+pod 'Objection'
 
 generate_bridge_support!
 ```
@@ -28,14 +28,14 @@ In iOS, if the deployment target requires it (< 4.3), armv6 will be added to ARC
 Sometimes you may want to specify different dependencies for different targets of your app. This can be done using target block in your podfile:
 
 ```ruby
-dependency 'RestKit'
+pod 'RestKit'
 
 target :debug do
-    dependency 'CocoaLumberjack'
+    pod 'CocoaLumberjack'
 end
 
 target :test, :exclusive => true do
-    dependency 'Kiwi'
+    pod 'Kiwi'
 end
 ```
 
