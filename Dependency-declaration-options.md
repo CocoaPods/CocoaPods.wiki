@@ -80,7 +80,7 @@ Finally, if no man alive has created a podspec, for the library you want
 to use, yet, you will have to specify the library yourself.
 
 
-When you omit arguments and pass a block to `dependency`, an instance of
+When you omit arguments and pass a block to `pod`, an instance of
 Pod::Specification is yielded to the block. This is the same class which
 is normally used to specify a Pod.
 
