@@ -47,11 +47,19 @@ summary                | yes      | A short description.
 description            | no       | An optional longer description.
 documentation          | no       | Any additional option to pass to appledoc.
 source                 | yes      | The location from where the source should be retreived.
-header_dir             | no       | The directory where to store the headers files so they don't break includes.
 header_mappings_dir    | no       | If not provided the headers files are flattened. Otherwise if a directory is provided the folder structure is preserved from it.
 prefix_header_contents | no       | Any content to inject in the prefix header of the pod project.
 prefix_header_file     | no       | A file to inject in the prefix header of the pod project.
 requires_arc           | no       | If the Pod uses ARC.
+
+
+## First defined attributes.
+
+Attributes that take the value of the first defined in the specification chain.
+
+Attribute              |  Description
+---------------------- |  -------------
+header_dir             |  The directory where to store the headers files so they don't break includes.
 
 ## Chained attributes
 
@@ -66,6 +74,7 @@ resources                   | A list of resources. These are copied into the tar
 preserve_paths              | Any file that should not be cleaned (CocoaPods cleans all files by default).
 exclude_header_search_paths | Headers that should not be visible to the Pods project.
 frameworks                  | A list of frameworks that the client application needs to link against.
+weak_frameworks             | A list of frameworks that the client application needs to weakly link against.
 libraries                   | A list of libraries that the client application needs to link against.
 xcconfig                    | Any flag to add to final xcconfig file.
 compiler_flags              | A list of compiler flags to pass for the files of the specification.
