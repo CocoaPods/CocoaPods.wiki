@@ -1,4 +1,5 @@
     Pod::Spec.new do |s|
+      s.name         = 'LibraryName'
       s.version      = '1.0.0'                                                                  # 1
       s.summary      = 'A library that retrieves the current price of your favorite ice cream.' # 2
       s.author       = 'Eloy Durán' => 'eloy.de.enige@gmail.com'                                # 3
@@ -16,7 +17,7 @@
    of 1.4 through 1.9.
 
 See the [existing specs][spec-repo] and the [example PodSpec file][example] for a full list of the available
-attributes and more detailed information. **_NOTE: At the moment this full example is outdated._**
+attributes and more detailed information.
 
 [spec-repo]: https://github.com/CocoaPods/Specs
-[example]: https://github.com/CocoaPods/CocoaPods/blob/master/examples/IdeasExample.podspec
+[example]: https://github.com/CocoaPods/CocoaPods/blob/master/examples/Example.podspec
