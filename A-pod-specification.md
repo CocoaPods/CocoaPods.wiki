@@ -11,7 +11,7 @@
 1. The version of this pod.
 2. A short summary of this pod’s description. Add `description` for a more elaborate description.
 3. The author of this pod and his/her email address.
-4. Where to retrieve this pod’s source.
+4. Where to retrieve this pod’s source. :tag specifies a tagged version. This can be overridden in the Podfile by specifying :head instead of a version.
 5. A list of file patterns that indicate the source files to add to the static library project.
 6. Defines a dependency of the library itself, with a version requirement
    of 1.4 through 1.9.
