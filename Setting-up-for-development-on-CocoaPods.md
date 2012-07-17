@@ -55,6 +55,6 @@ Other advanced aliases:
 
     _Note: The no-color option is not supported in this environment._  
 
-## Release process
+## After creating your patch.
 
-For information on which branch to use and when a new release should be made see the [[Release process]] page.
+For information on when a new release should be made see the [[Release process]] page and see the [[Push access]] page for info regarding our policy.
