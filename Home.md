@@ -30,6 +30,7 @@ Welcome to the CocoaPods wiki!
 * [[Using the bleeding edge version of CocoaPods]]
 * [[Setting up for development on CocoaPods]]
 * [[Release process]]
+* [[Push access]]
 
 ## More resources
 * [[FAQ]]
