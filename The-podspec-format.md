@@ -46,7 +46,7 @@ homepage               | yes      | The homepage of the pod.
 summary                | yes      | A short description.
 description            | no       | An optional longer description.
 documentation          | no       | Any additional option to pass to appledoc.
-source                 | yes      | The location from where the source should be retreived.
+source                 | yes      | The location from where the source should be retrieved.
 header_mappings_dir    | no       | If not provided the headers files are flattened. Otherwise if a directory is provided the folder structure is preserved from it.
 prefix_header_contents | no       | Any content to inject in the prefix header of the pod project.
 prefix_header_file     | no       | A file to inject in the prefix header of the pod project.
