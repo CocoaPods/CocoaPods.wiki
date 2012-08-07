@@ -1,6 +1,6 @@
 **_NOTE that as of yet pushing specs hasn't been implemented yet, you will have to perform the work manually for now._**
 
-In general
+With yourself (and in general)
 ==========
 
 CocoaPod uses git repositories with `.podspec` files as its database. In order
