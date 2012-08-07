@@ -14,7 +14,7 @@ Welcome to the CocoaPods wiki!
 * [[Examples of specifications]]
 * [[Specification deprecated attributes]]
 * [[Changing your local CocoaPods for new versions]]
-* [[Sharing pod specifications]]
+* [[Sharing pod specifications with yourself and the world]]
 
 ### Podfile
 
