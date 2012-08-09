@@ -45,15 +45,18 @@ This file defines three targets:
 2. Target "debug" which produces libPods-debug.a. This target depends on libraries declared at the top level and inside target block - RestKit and CocoaLumberjack;
 3. Target "test" which produces libPods-test.a. This target is declared as exclusive, so it includes _only_ dependencies declared inside target block - Kiwi.
 
-Note, that cocoapods automatically links every target in the podfile with your project. For this reason the names of the targets should match. If for any reason you want to specify a target in your podfile with a different name, you can set the `link_with` attribute:
+Some important details to take into consideration are:
+- Note, that cocoapods automatically links every target in the podfile with your project. For this reason the names of the targets should match. If for any reason you want to specify a target in your podfile with a    different name, you can set the `link_with` attribute:
 
-```ruby
-target :test, :exclusive => true do
-    link_with 'MyAppTests'
-end
-```
+    ```ruby
+    target :test, :exclusive => true do
+      link_with 'MyAppTests'
+    end
+    ```
 
-Another important point to take into consideration is the targets, by default, are exclusive if their parent has a different platform.
+- Targets, by default, are exclusive if their parent has a different platform.
+- The main target of the Podfile, is always linked with the first target of the final Project.
+
 
 ## A More Complex example
 
