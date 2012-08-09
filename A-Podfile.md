@@ -53,4 +53,44 @@ target :test, :exclusive => true do
 end
 ```
 
+Another important point to take into consideration is the targets, by default, are exclusive if their parent has a different platform.
+
+## A More Complex example
+
+```ruby
+platform :ios, "4.0"
+pod 'SubjectiveScript.m'
+
+target '_.m-iosTests' do
+  pod 'QUnit.m'
+end
+
+target '_.m-osx', :exclusive => false do
+
+  platform :osx
+  target '_.m-osxTests' do
+    pod 'QUnit.m'
+  end
+end
+```
+
+This podfile would result in the following resolution:
+
+```
+Resolving dependencies for target `default' (iOS 4.0):
+  - SubjectiveScript.m
+
+Resolving dependencies for target `_.m-iosTests' (iOS 4.0):
+  - QUnit.m
+  - SubjectiveScript.m
+
+Resolving dependencies for target `_.m-osx' (OS X 10.6):
+  - SubjectiveScript.m
+
+Resolving dependencies for target `_.m-osxTests' (OS X 10.6):
+  - QUnit.m
+  - SubjectiveScript.m
+```
+
+
 For more (up-to-date) information see the [Podfile docs](http://rubydoc.info/gems/cocoapods/Pod/Podfile).
