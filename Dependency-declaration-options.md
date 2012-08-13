@@ -34,7 +34,6 @@ For more information, regarding versioning policy, see:
 * http://semver.org
 * http://docs.rubygems.org/read/chapter/7
 
-
 ## Dependency on a library, outside those available in a spec repo.
 
 ### From a podspec in the root of a library repo.
@@ -95,3 +94,15 @@ is normally used to specify a Pod.
 
 For more info on the definition of a Pod::Specification see:
 https://github.com/CocoaPods/CocoaPods/wiki/A-pod-specification
+
+## Using the head version of a spec
+
+If you want to use the most recent revision of a library you can use the
+head option.
+
+```ruby
+  pod 'libPusher', :head
+```
+
+__Note:__ Not all libraries support this option and the podspec of the pod might
+not be compatible with the latest revision of the library.
