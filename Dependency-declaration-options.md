@@ -38,7 +38,7 @@ For more information, regarding versioning policy, see:
 
 ### From a podspec in the root of a library repo.
 
-Sometimes you may want to use the bleeding edge version of a Pod. Or a
+Sometimes you may want to use the fork of a repo, or a
 specific revision. If this is the case, you can specify that with your
 dependency declaration.
 
@@ -46,13 +46,13 @@ dependency declaration.
 To use the `master` branch of the repo:
 
 ```
-  pod 'TTTFormatterKit', :git => 'https://github.com/gowalla/AFNetworking.git'
+  pod 'AFNetworking', :git => 'https://github.com/gowalla/AFNetworking.git'
 ```
 
 Or specify a commit:
 
 ```
-  pod 'TTTFormatterKit', :git => 'https://github.com/gowalla/AFNetworking.git', :commit => '082f8319af'
+  pod 'AFNetworking', :git => 'https://github.com/gowalla/AFNetworking.git', :commit => '082f8319af'
 ```
 
 It is important to note, though, that this means that the version will
