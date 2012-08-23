@@ -59,6 +59,7 @@ Attributes that take the value of the first defined in the specification chain.
 Attribute              |  Description
 ---------------------- |  -------------
 header_dir             |  The directory where to store the headers files so they don't break includes.
+requires_arc           |  Wether the specification uses ARC.
 
 ## Chained attributes
 
@@ -79,7 +80,6 @@ libraries                   | A list of libraries that the client application ne
 xcconfig                    | Any flag to add to final xcconfig file.
 compiler_flags              | A list of compiler flags to pass for the files of the specification.
 dependency                  | Any Pods that specification depends on.
-requires_arc                | If the Pod uses ARC.
 
 All of these attributes support platform specific values.
 
