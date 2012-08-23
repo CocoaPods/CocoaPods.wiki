@@ -50,7 +50,6 @@ source                 | yes      | The location from where the source should be
 header_mappings_dir    | no       | If not provided the headers files are flattened. Otherwise if a directory is provided the folder structure is preserved from it.
 prefix_header_contents | no       | Any content to inject in the prefix header of the pod project.
 prefix_header_file     | no       | A file to inject in the prefix header of the pod project.
-requires_arc           | no       | If the Pod uses ARC.
 
 
 ## First defined attributes.
@@ -70,6 +69,7 @@ None of those attributes is strictly required, but a specification must at least
 Attribute                   | Description 
 --------------------------- | -------------
 source_files                | The source files of the specification.
+public_header_files         | The header files that should be made available to the application.
 resources                   | A list of resources. These are copied into the target bundle with a build phase script.
 preserve_paths              | Any file that should not be cleaned (CocoaPods cleans all files by default).
 exclude_header_search_paths | Headers that should not be visible to the Pods project.
@@ -79,6 +79,7 @@ libraries                   | A list of libraries that the client application ne
 xcconfig                    | Any flag to add to final xcconfig file.
 compiler_flags              | A list of compiler flags to pass for the files of the specification.
 dependency                  | Any Pods that specification depends on.
+requires_arc                | If the Pod uses ARC.
 
 All of these attributes support platform specific values.
 
