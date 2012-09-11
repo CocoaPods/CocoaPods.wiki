@@ -106,3 +106,11 @@ head option.
 
 __Note:__ Not all libraries support this option and the podspec of the pod might
 not be compatible with the latest revision of the library.
+
+## Working on a Pod
+
+If you want to work on a Pod you can use a working copy from a local folder. Using this option the Pods project links directly to the files of this copy. This option requires a podspec in the folder. 
+
+```ruby
+  pod 'libPusher', :local => '~/path/libPusher'
+```
