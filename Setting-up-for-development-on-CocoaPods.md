@@ -2,7 +2,6 @@
 
         $ git clone git://github.com/CocoaPods/CocoaPods.git
         $ cd CocoaPods
-        $ git checkout develop
 
       See [release process](Release-process).
 
