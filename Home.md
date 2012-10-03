@@ -9,6 +9,7 @@ Welcome to the CocoaPods wiki!
 
 * [[Dependency version workflow]]
 * [[Working on a Pod]]
+* [[Creating and maintaining a Pod]]
 
 ## Advanced
 
