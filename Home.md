@@ -4,7 +4,11 @@ Welcome to the CocoaPods wiki!
 
 * [[A Podfile]]
 * [[Creating a project that uses CocoaPods]]
+
+## Workflows
+
 * [[Dependency version workflow]]
+* [[Working on a Pod]]
 
 ## Advanced
 
