@@ -48,6 +48,9 @@ $ cd ~/code/Pods/NAME
 $ edit NAME.podspec
 # set the new version to 0.0.1
 # set the new tag to 0.0.1
+$ pod spec lint --local
+
+$ git add -A && git commit -m "Release 0.0.1."
 $ git tag '0.0.1'
 $ git push --tags
 $ pod push master
@@ -61,4 +64,3 @@ You can also simplify the podspec to skip a step:
 #s.source = { :git => "https://example.com/repo.git", :tag => "v#{s.version}" }
 
 ```
-
