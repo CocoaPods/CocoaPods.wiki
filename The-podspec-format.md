@@ -59,7 +59,7 @@ Attributes that take the value of the first defined in the specification chain.
 Attribute              |  Description
 ---------------------- |  -------------
 header_dir             |  The directory where to store the headers files so they don't break includes.
-requires_arc           |  Wether the specification uses ARC.
+requires_arc           |  Whether the specification uses ARC.
 
 ## Chained attributes
 
