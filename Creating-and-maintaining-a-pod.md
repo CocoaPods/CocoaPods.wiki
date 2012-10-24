@@ -4,13 +4,15 @@ The following file structure is suggested:
 
 ```
 .
-|-- Classes
-|-- Resources
-|-- Project
-    |-- Podfile
-|-- LICENSE
-|-- Readme.markdown
-|-- NAME.podspec
+├── Classes
+    └── ios
+    └── osx
+├── Resources
+├── Project
+    └── Podfile
+├── LICENSE
+├── Readme.markdown
+└── NAME.podspec
 ```
 
 The suggested Project/Podfile
