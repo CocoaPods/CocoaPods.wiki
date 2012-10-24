@@ -1,4 +1,3 @@
-
 The master repo contains specifications of open-source Objective-C libraries.
 
 ## Details
@@ -78,7 +77,7 @@ You need to fork the master repo on github, then you need to :
     git add remote myfork https://github.com/YOUR_USER_NAME/Specs.git
     cp ~/Bananas.podspec ~/.cocoapods/master/Bananas/VERSION/
     git push myfork
-    git checkout -b master
+    git checkout master
 
 Once you pushed you changes you can make a pull request on CocoaPods/Specs.
 
