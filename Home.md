@@ -26,6 +26,7 @@ Welcome to the CocoaPods wiki!
 
 ### Specification Repositories
 * [[Working with repositories]]
+* [[Contributing to the master repo]]
 
 ## Ancillary Features
 
