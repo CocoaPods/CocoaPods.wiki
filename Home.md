@@ -13,6 +13,9 @@ Welcome to the CocoaPods wiki!
 
 ## Advanced
 
+### Podfile
+* [[Dependency declaration options]]
+
 ### Specifications
 * [[A pod specification]]
 * [[The podspec format]]
@@ -21,9 +24,8 @@ Welcome to the CocoaPods wiki!
 * [[Changing your local CocoaPods for new versions]]
 * [[Sharing pod specifications with yourself and the world]]
 
-### Podfile
-
-* [[Dependency declaration options]]
+### Specification Repositories
+* [[Creating a custom repo]]
 
 ## Ancillary Features
 
