@@ -25,7 +25,7 @@ Welcome to the CocoaPods wiki!
 * [[Sharing pod specifications with yourself and the world]]
 
 ### Specification Repositories
-* [[Creating a custom repo]]
+* [[Working with repositories]]
 
 ## Ancillary Features
 
