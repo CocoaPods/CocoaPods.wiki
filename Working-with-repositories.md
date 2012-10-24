@@ -19,7 +19,7 @@ $ tree | head
         └── A2DynamicDelegate.podspec
 ```
 
-Although the master repo is backed by a git repository, this is not required. A repository to be valid is only required to respect the above described file structure.
+Although the master repo is backed by a git repository, this is not required. For a repository to be valid it is only required to respect the above described file structure.
 
 CocoaPods stores its repositories in the `~/.cocoapods/` folder.
 
