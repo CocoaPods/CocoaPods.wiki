@@ -41,7 +41,7 @@ Attribute              | Required | Description
 name                   | yes      | The name of the pod or of the subspec.
 version                | yes      | The version of the pod (see Semver).
 authors                | yes      | The email and the name of the authors of the library.
-license                | yes      | The license type, optionally the file or the text can be specified.
+license                | yes      | The license type, optionally the file or the text can be specified.  If only a type is specified, your repo must have a license file in the base directory named `LICENSE*.*'
 homepage               | yes      | The homepage of the pod.
 summary                | yes      | A short description.
 description            | no       | An optional longer description.
