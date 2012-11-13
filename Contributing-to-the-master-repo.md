@@ -74,7 +74,7 @@ You need to fork the master repo on github, then you need to :
 
     cd ~/.cocoapods/master
     git checkout -b fork
-    git add remote myfork https://github.com/YOUR_USER_NAME/Specs.git
+    git remote add myfork https://github.com/YOUR_USER_NAME/Specs.git
     cp ~/Bananas.podspec ~/.cocoapods/master/Bananas/VERSION/
     git push myfork
     git checkout master
