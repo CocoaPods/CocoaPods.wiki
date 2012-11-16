@@ -2,7 +2,7 @@
 
 Some libraries are big and encompass multiple modules. To avoid bloating clients it is possible to specify subspecs within pods. A subspec, in general, is a narrower specification that describes a single component of the parent specification.
 
-For example lets consider the [ShareKit](https://github.com/ShareKit/ShareKit) pod. ShareKit has 12 sharers at the time of writing (Evernote, Facebook ... Vkontakte). To include the whole library it is just possible to specify `dependency 'ShareKit'` in [[a Podfile]]. On the hand if an application only wishes to include sharers for Facebook and Twitter it can just specify in its podfile:
+For example lets consider the [ShareKit](https://github.com/ShareKit/ShareKit) pod. ShareKit has 12 sharers at the time of writing (Evernote, Facebook ... Vkontakte). To include the whole library it is just possible to specify `pod 'ShareKit'` in [[a Podfile]]. On the hand if an application only wishes to include sharers for Facebook and Twitter it can just specify in its podfile:
 
 ```
 pod 'ShareKit/Facebook'
