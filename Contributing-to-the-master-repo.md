@@ -7,6 +7,8 @@ The master repo contains specifications of open-source Objective-C libraries.
 
 ## Contributing
 
+To ensure a high quality and reliable collection of Pods the master repo is strict about the acceptable specifications. The CocoaPods linter (see the `pod spec lint` command) is used to validate specification and no errors or warnings are accepted.
+
 The highest priority of the master repo is to guarantee the integrity of existing
 CocoaPods installations.
 
