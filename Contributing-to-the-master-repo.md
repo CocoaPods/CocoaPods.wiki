@@ -1,3 +1,8 @@
+
+__This guide is a stub__
+***
+
+
 The master repo contains specifications of open-source Objective-C libraries.
 
 ## Details
