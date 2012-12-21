@@ -30,6 +30,21 @@ dependencies](https://github.com/CocoaPods/Specs/wiki/Cross-dependencies-resolut
 
 ## Unversioned libraries
 
+Semantic versioning a library with a tag is very cheap and provides benefits also to non CocoaPods users as it provides the information about the available versions of a library and about how each versions compares to the others.
+
+Consider the following example:
+
+```ruby
+pod 'A' # requires 'C','> 2.0'
+pod 'B' # requires 'C','~> 2.0.5'
+```
+
+Without semantic versioning would not be possible to perform any kind of **cross-resolution**, because CocoaPods would not have the information necessary. This is likely the most important feature of CocoaPods because it enables a new workflow for dependencies which is more robust, easier to maintain and more agile. For example, consider opening a Podfile with 50 dependencies after a year.
+
+Semantic version allows also to upgrade the dependencies of an application with a reasonable expectation of the changes and the adjustments which would be required to the code base. A patch level change is always considered safe, a minor update introduces new behavior however it should not impact on the existing, while a major change is considered breaking and could require and extensive update the to the code base of the client.
+
+###### 0.0.1 Version
+
 One of the CocoaPods goals is to promote the discovery of open-source software,
 for this reason new Pods for libraries which are not versioned are accepted in
 the master repo. The specifications of those pods should carry the version
@@ -47,11 +62,11 @@ can't be updated until the author starts to tag them.__
 
 If you need to update an un-versioned library you can:
 - Asks the author to version the library.
+- Create a podspec and use it in a private repo.
 - Maintain a fork which is versioned. This fork should be clearly namespaced
   from the original library according the `NAME@USER` convention (e.g.
   `Reachability@irrationalfab`). It should also mention in the summary that it
   is a versioned fork.
-- Create a podspec and use it in a private repo.
 
 
 ## Creating podspecs
