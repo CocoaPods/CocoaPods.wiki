@@ -43,7 +43,7 @@ Without semantic versioning would not be possible to perform any kind of **cross
 
 Semantic version allows also to upgrade the dependencies of an application with a reasonable expectation of the changes and the adjustments which would be required to the code base. A patch level change is always considered safe, a minor update introduces new behavior however it should not impact on the existing, while a major change is considered breaking and could require and extensive update the to the code base of the client.
 
-###### 0.0.1 Version
+##### 0.0.1 Version
 
 One of the CocoaPods goals is to promote the discovery of open-source software,
 for this reason new Pods for libraries which are not versioned are accepted in
@@ -91,7 +91,7 @@ When a podspec lints you can submit it to the master repo.
 
 ##### Without push access
 
-You need to fork the master repo on github, then you need to :
+You need to fork the master repo on github, then you need to:
 
     cd ~/.cocoapods/master
     git checkout -b fork
