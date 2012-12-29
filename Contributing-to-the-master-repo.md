@@ -104,4 +104,6 @@ Once you pushed you changes you can make a pull request on CocoaPods/Specs.
 
 ##### With push access
 
-    $ pod push Bananas.podspec
+    $ pod push master Bananas.podspec
+
+This will validate the podspec similar to using `pod spec lint Bananas.podspec` and if it is valid, it will add it to your local `~/.cocoapods/master` repo, and then ask for your Github credentials to push it to the CocoaPods/specs repo. You can also substitute `master` with another specs repo.
