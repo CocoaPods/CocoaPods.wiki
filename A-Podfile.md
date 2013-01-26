@@ -23,6 +23,12 @@ platform :ios, '4.0'
 
 In iOS, if the deployment target requires it (< 4.3), armv6 will be added to ARCHS.
 
+To target Mac OS X, you set the following platform : 
+
+```ruby
+platform :osx
+```
+
 ## Multiple targets
 
 Sometimes you may want to specify different dependencies for different targets of your app. This can be done using target block in your podfile:
