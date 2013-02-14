@@ -1,4 +1,4 @@
-##### 1. “CocoaPods is not ready for prime-time yet.”
+## 1. “CocoaPods is not ready for prime-time yet.”
 
 Correct. Version 1.0.0 will be the milestone where we feel confident that all the basic requirements of a Objective-C dependency manager are fulfilled.
 
