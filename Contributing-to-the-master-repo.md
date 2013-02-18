@@ -60,6 +60,8 @@ for this.
 __To prevent collisions with possible future versions, unversioned libraries
 can't be updated until the author starts to tag them.__
 
+Simply put, this means that **no** other version than `0.0.1` may point to an arbitrary commit. Ideally it should point to a fixed point in history, for instance a tag.
+
 If you need to update an un-versioned library you can:
 - Asks the author to version the library.
 - Create a podspec and use it in a private repo.
