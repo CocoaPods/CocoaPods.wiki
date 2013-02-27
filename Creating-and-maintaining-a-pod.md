@@ -21,7 +21,7 @@ The suggested Project/Podfile
  platform :ios
 #platform :osx
 
- podspec :path => "../NAME.podspec"
+ podspec :podspec => "../NAME.podspec"
 ```
 
 The `podspec` is a shortcut to require all the dependencies specified in `NAME.podspec`.
