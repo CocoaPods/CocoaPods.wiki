@@ -37,3 +37,23 @@ end
 ```
 
 In a podfile `require ShareKit` result in the inclusion of the whole library, while `require ShareKit/Facebook` can be used if you are interested only in the Facebook sharer.
+
+## A specification with subspecs from submodules
+
+If you have some submodules in the repository you need to set to `true` the `:submodules` key of the `s.source` Hash.
+Then you'll be able to specify subspec like above.
+
+```ruby
+Pod::Spec.new do |s|
+  s.name          = 'SDLoginKit'
+  s.source   = { :git => 'https://github.com/dulaccc/SDLoginKit.git', :commit => '25e0464', :submodules => true }
+  s.source_files = 'SDLoginKit/**/*.{h,m}'
+  # ...
+
+  s.subspec 'SDKit' do |sdkit|
+    sdkit.source_files = 'SDKit/**/*.{h,m}'
+    sdkit.resources = 'SDKit/**/Assets/*.png'
+  end
+  # ...
+end
+```
