@@ -23,6 +23,7 @@ Welcome to the CocoaPods wiki!
 * [[Specification deprecated attributes]]
 * [[Changing your local CocoaPods for new versions]]
 * [[Sharing pod specifications with yourself and the world]]
+* [[Transition guide]]
 
 ### Specification Repositories
 * [[Working with repositories]]
