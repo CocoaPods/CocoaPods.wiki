@@ -9,6 +9,11 @@ Real world example: [MapBox.podspec](https://github.com/dulaccc/mapbox-ios-sdk/b
 
 > NB: Use hooks only if you can't do it another way. Indeed, the core development team will soon replace this workaround-methods with a new proper set of parameters that will increase security and avoid to deal with complex code.
 
+### inline podspec dependency
+
+You may have used *inline podspec dependencies* for libraries without any official podspec files. This feature is not available anymore and instead you should [use the `:local` option](https://github.com/CocoaPods/CocoaPods/wiki/Dependency-declaration-options#working-on-a-pod) and add a podspec file yourself.
+
+
 ### screenshots in the spec
 
 The pod specification supports screenshots now through the attribute [`screenshots`](https://github.com/CocoaPods/Core/blob/master/lib/cocoapods-core/specification/root_attribute_accessors.rb#L116) as an array of strings.
