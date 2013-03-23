@@ -6,14 +6,14 @@ When starting out with a project it is likely that you will want to use the
 latest version of a Pod. If this is the case, simply omit the version
 requirements.
 
-```
+``` ruby
   pod 'SSZipArchive'
 ```
 
 Later on in the project you may want to freeze to a specific version of a
 Pod, in which case you can specify that version number.
 
-```
+``` ruby
   pod 'Objection', '0.9'
 ```
 
@@ -45,13 +45,13 @@ dependency declaration.
 
 To use the `master` branch of the repo:
 
-```
+``` ruby
   pod 'AFNetworking', :git => 'https://github.com/gowalla/AFNetworking.git'
 ```
 
 Or specify a commit:
 
-```
+``` ruby 
   pod 'AFNetworking', :git => 'https://github.com/gowalla/AFNetworking.git', :commit => '082f8319af'
 ```
 
@@ -69,7 +69,7 @@ use one of the approaches outlined in the sections below.
 If a podspec is available from another source outside of the library’s
 repo. Consider, for instance, a podspec available via HTTP:
 
-```
+``` ruby
   pod 'JSONKit', :podspec => 'https://raw.github.com/gist/1346394/1d26570f68ca27377a27430c65841a0880395d72/JSONKit.podspec'
 ```
 
@@ -83,7 +83,7 @@ When you omit arguments and pass a block to `pod`, an instance of
 Pod::Specification is yielded to the block. This is the same class which
 is normally used to specify a Pod.
 
-```
+``` ruby
   pod do |spec|
     spec.name         = 'JSONKit'
     spec.version      = '1.4'
