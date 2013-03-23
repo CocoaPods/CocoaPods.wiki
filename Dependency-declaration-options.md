@@ -78,7 +78,7 @@ repo. Consider, for instance, a podspec available via HTTP:
 Finally, if no man alive has created a podspec, for the library you want
 to use, yet, you will have to specify the library yourself.
 
-We encourage creating the podspec yourself and referring to it using the :podspec option in your podfile. You can then optionally submit this to the [https://github.com/CocoaPods/Specs](Cocoapods/Specs) repository. 
+We encourage creating the podspec yourself and referring to it using the :podspec option in your podfile. You can then optionally submit this to the [Cocoapods/Specs](https://github.com/CocoaPods/Specs) repository. 
 
 ``` ruby
    pod 'PonyDebugger', :podspec => 'config/pods/PonyDebugger.podspec'
