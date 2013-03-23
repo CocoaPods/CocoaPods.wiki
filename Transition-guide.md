@@ -11,8 +11,7 @@ Real world example: [MapBox.podspec](https://github.com/dulaccc/mapbox-ios-sdk/b
 
 ### inline podspec dependency
 
-You may have used *inline podspec dependencies* for libraries without any official podspec files. This feature is not available anymore and instead you should [use the `:local` option](https://github.com/CocoaPods/CocoaPods/wiki/Dependency-declaration-options#working-on-a-pod) and add a podspec file yourself.
-
+You may have used *inline podspec dependencies* for libraries without any official podspec files. This feature is not available anymore and instead you should [use the `:podspec` option](https://github.com/CocoaPods/CocoaPods/wiki/Dependency-declaration-options#for-a-library-without-any-available-podspecs).
 
 ### screenshots in the spec
 
