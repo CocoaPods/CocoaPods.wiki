@@ -78,18 +78,10 @@ repo. Consider, for instance, a podspec available via HTTP:
 Finally, if no man alive has created a podspec, for the library you want
 to use, yet, you will have to specify the library yourself.
 
-
-When you omit arguments and pass a block to `pod`, an instance of
-Pod::Specification is yielded to the block. This is the same class which
-is normally used to specify a Pod.
+We encourage creating the podspec yourself and referring to it using the :podspec option in your podfile. You can then optionally submit this to the [https://github.com/CocoaPods/Specs](Cocoapods/Specs) repository. 
 
 ``` ruby
-  pod do |spec|
-    spec.name         = 'JSONKit'
-    spec.version      = '1.4'
-    spec.source       = { :git => 'https://github.com/johnezang/JSONKit.git', :tag => 'v1.4' }
-    spec.source_files = 'JSONKit.*'
-  end
+   pod 'PonyDebugger', :podspec => 'config/pods/PonyDebugger.podspec'
 ```
 
 For more info on the definition of a Pod::Specification see:
