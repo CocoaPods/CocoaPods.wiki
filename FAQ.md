@@ -15,6 +15,11 @@ Good first question. As a matter of fact we do.
 
 Definitely. There are several ways to do this. See the [documentation](https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/podfile.rb#L82) and an [example Podfile](https://github.com/CocoaPods/CocoaPods/blob/master/examples/SSCatalog/Podfile) for more info.
 
+### Can I workaround ‘Duplicate Symbol’ errors with a static libraries?
+
+This usually occurs when you’re using a closed-source third-party library that includes a common dependency of your application. One brute-force workaround is to remove the dependency from the static library, as described [here](http://atnan.com/blog/2012/01/12/avoiding-duplicate-symbol-errors-during-linking-by-removing-classes-from-static-libraries)
+
+However, in general, the vendor should really prefix any dependencies it includes, so you don’t need to deal with it. When this happens, please contact the vendor and ask them to fix it on their side and use the above method as a temporary workaround.
 
 ### I like to be able to browse the Pod’s source files in Xcode, why hide them outside of my project?
 
