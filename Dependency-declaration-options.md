@@ -104,5 +104,5 @@ not be compatible with the latest revision of the library.
 If you want to work on a Pod you can use a working copy from a local folder. Using this option the Pods project links directly to the files of this copy. This option requires a podspec in the folder. 
 
 ```ruby
-  pod 'libPusher', :local => '~/path/libPusher'
+  pod 'libPusher', :path => '~/path/libPusher'
 ```
