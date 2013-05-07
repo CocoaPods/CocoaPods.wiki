@@ -44,3 +44,9 @@ Starting from Xcode 4, [Apple introduced workspaces for this very purpose](http:
 Since then, they have also added workspace files to each xcodeproj document, leading people to believe that a workspace is user data only. This is simply incorrect and you should **not** ignore workspace documents any longer, if you were doing so.
 
 Note that CocoaPods itself does not require the use of a workspace. If you prefer to use sub-projects, you can do so by running `pod install --no-integrate`, which will leave integration into your project up to you as you see fit.
+
+
+
+## 7. “I don’t like the MacRuby dependency!”
+
+That’s ok, there is **no** MacRuby dependency. There was one back in the early days, but those days are long gone.
