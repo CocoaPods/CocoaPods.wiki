@@ -50,3 +50,13 @@ Note that CocoaPods itself does not require the use of a workspace. If you prefe
 ## 7. “I don’t like the MacRuby dependency!”
 
 That’s ok, there is **no** MacRuby dependency. There was one back in the early days, but those days are long gone.
+
+
+
+## 8. “Why do I have to install Ruby to use CocoaPods?”
+
+You don’t. OS X comes with Ruby (1.8.7) pre-installed in `/usr/bin/ruby`.
+
+The _only_ thing you have to install are the Xcode command-line tools.
+
+If, however, you want a bit more speed, or are using Ruby for other development tasks, you might want to take a look at installing a newer Ruby version through managers like [rbenv](https://github.com/sstephenson/rbenv) or [RVM](https://rvm.io).
