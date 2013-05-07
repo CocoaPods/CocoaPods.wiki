@@ -1,13 +1,22 @@
-## 1. “CocoaPods is not ready for prime-time yet.”
+## 1. “Why not just use git submodules?”
+
+CocoaPods is **not** about downloading code. While it does do that, but it’s arguably the least interesting part.
+
+What defines CocoaPods are the (cross) dependency resolution, version management, and automating the ‘integrating it into Xcode’ parts.
+
+Finally, even if you’re looking just for a downloader, consider that there are in fact other SCMs being used than just git. CocoaPods, on the other hand, is agnostic and handles Subversion, Mercurial, and zip/tarballs from local or HTTP locations.
+
+
+## 2. “CocoaPods is not ready for prime-time yet.”
 
 Correct. Version 1.0.0 will be the milestone where we feel confident that all the basic requirements of a Objective-C dependency manager are fulfilled.
 
 Once we reach the 1.0.0 milestone we will –for the first time ever– contact the community at large through mailing-lists such as cocoa-dev.
 
 
-## 2. “CocoaPods doesn’t do X, so it’s unusable.”
+## 3. “CocoaPods doesn’t do X, so it’s unusable.”
 
-First see point #1, then consider that unless you tell us about the missing feature and why it is important, it won’t happen at all. We don’t scour Twitter to look for work, so please file a [ticket](https://github.com/CocoaPods/CocoaPods/issues/new), or, better yet, in the form of a pull-request.
+First see point #2, then consider that unless you tell us about the missing feature and why it is important, it won’t happen at all. We don’t scour Twitter to look for work, so please file a [ticket](https://github.com/CocoaPods/CocoaPods/issues/new), or, better yet, in the form of a pull-request.
 
 
 ## 3. “CocoaPods doesn’t do dependency resolution.”
@@ -18,17 +27,17 @@ If you’re familiar with Ruby then you can compare the former (the current Coco
 
 Adding conflict resolution to CocoaPods is on our TODO list and we will try to work with the Bundler team to see if we can share their algorithm, but this will be one of the last things we’ll work on. A feature like this will require a stable basis and since we’re not there yet, working on it now would only make working on the basis more complex than necessary.
 
-Finally, while conflict resolving is a definite must-have, you should ask yourself if you’re not using too much dependencies whenever you run into conflicts, as this is in general a good indicator. See the link to a blog post about this in #4.
+Finally, while conflict resolving is a definite must-have, you should ask yourself if you’re not using too much dependencies whenever you run into conflicts, as this is in general a good indicator. See the link to a blog post about this in #5.
 
 
-## 4. “CocoaPods is bad for the community, because it makes it too easy for users to add many dependencies.”
+## 5. “CocoaPods is bad for the community, because it makes it too easy for users to add many dependencies.”
 
 This is akin to saying “guns kill people”, but everybody knows it’s really people who kill people (and [psychotic bears with machetes](http://www.sebastienmillon.com/Machete-Bear-Art-Print-15-00)). Furthermore, this reasoning applies to basically any means of fetching code (e.g. git) and as such is not a discussion worth having.
 
 What _is_ worth discussing, however, is informing the user to be responsible. Ironically enough, the original author of CocoaPods is convinced using a lot of dependencies is a really bad idea. For practical advice on how to deal with this, you should read [this blog post](http://www.fngtps.com/2013/a-quick-note-on-minimal-dependencies-in-ruby-on-rails/) by [Manfred Stienstra](http://twitter.com/manfreds).
 
 
-## 5. “CocoaPods uses workspaces, which are considered user data. Why does it not use normal sub-projects?”
+## 6. “CocoaPods uses workspaces, which are considered user data. Why does it not use normal sub-projects?”
 
 Starting from Xcode 4, [Apple introduced workspaces for this very purpose](http://developer.apple.com/library/ios/#featuredarticles/XcodeConcepts/Concept-Workspace.html).
 
