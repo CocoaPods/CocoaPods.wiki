@@ -49,7 +49,7 @@ Note that CocoaPods itself does not require the use of a workspace. If you prefe
 
 ## 7. “I don’t like the MacRuby dependency!”
 
-That’s ok, there is **no** MacRuby dependency. There was one back in the early days, but those days are long gone.
+That’s ok, there is **no** MacRuby dependency whatsoever. In fact, the current version doesn’t even work on MacRuby. We did use MacRuby back in the early days, but those days are loooooong gone.
 
 
 
