@@ -2,7 +2,7 @@
 
 CocoaPods is **not** about downloading code. While it does do that, but it’s arguably the least interesting part.
 
-What defines CocoaPods are the (cross) dependency resolution, version management, and automating the ‘integrating it into Xcode’ parts.
+What defines CocoaPods are the (cross) dependency resolution, (semantic) version management, and automating the ‘integrating it into Xcode’ parts.
 
 Finally, even if you’re looking just for a downloader, consider that there are in fact other SCMs being used than just git. CocoaPods, on the other hand, is agnostic and handles Subversion, Mercurial, and zip/tarballs from local or HTTP locations.
 
