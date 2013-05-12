@@ -1,4 +1,4 @@
-## A Simple specification
+## A Simple specification.
 
 ```ruby
 Pod::Spec.new do |s|
