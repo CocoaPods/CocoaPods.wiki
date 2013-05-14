@@ -51,6 +51,8 @@ Note that CocoaPods itself does not require the use of a workspace. If you prefe
 
 That’s ok, there is **no** MacRuby dependency whatsoever. In fact, the current version doesn’t even work on MacRuby. We did use MacRuby back in the early days, but those days are loooooong gone.
 
+The reason we used it back then, was so that we could focus on the core part of CocoaPods, instead of details like reading/writing property lists (i.e. Xcode projects). MacRuby supports the CFPropertyList API natively, whereas standard Ruby does not. Since then –starting from CocoaPods 0.5.0– we have added a Ruby C-extension to take care of this and deprecated MacRuby support.
+
 
 
 ## 8. “Why do I have to install Ruby to use CocoaPods?”
