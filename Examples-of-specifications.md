@@ -11,7 +11,7 @@ Pod::Spec.new do |s|
   s.source       = { :git => 'git://github.com/lukeredpath/libPusher.git', :tag => 'v1.3' }
   s.source_files = 'Library/*'
   s.requires_arc = true
-  s.dependency 'SocketRocket', :git => "git://github.com/square/SocketRocket", :commit => "ec6c145f4a"
+  s.dependency 'SocketRocket'
 end
 ```
 
