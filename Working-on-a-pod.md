@@ -22,7 +22,7 @@ $ git clone https://github.com/AFNetworking/AFNetworking
 ```
 
 ```ruby
-pod 'AFNetworking', :local => '~/Desktop/AFNetworking'
+pod 'AFNetworking', :path => '~/Desktop/AFNetworking'
 ```
 
 ```console
