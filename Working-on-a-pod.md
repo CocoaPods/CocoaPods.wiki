@@ -44,7 +44,7 @@ If a file of a linked library is added or removed it is necessary to run `pod in
 
 ---
 
-The library is relatively referenced so teams can agree in a file structure for working in tandem with internal libraries. If multiple members of a team follow the same file structure the can keep `:local` and everything will work. However they should manage manually the checked out revision of the linked library. 
+The library is relatively referenced so teams can agree in a file structure for working in tandem with internal libraries. If multiple members of a team follow the same file structure the can keep `:path` and everything will work. However they should manage manually the checked out revision of the linked library. 
 
 ```
 ~/Code/Applications/MyApp
