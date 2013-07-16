@@ -5,7 +5,7 @@ Good first question. As a matter of fact we do.
 ![Klompen are the bomb](http://www.dagjeweg.nl/img/dagjeweg/klompen-1781.jpg)
 
 
-### What are CocoaPods’ goals?
+### What are CocoaPods’s goals?
 
 1. Make working with dependencies simple.
 2. Improve library discoverability and engagement by providing an ecosystem that facilitates this.
@@ -15,13 +15,13 @@ Good first question. As a matter of fact we do.
 
 Definitely. There are several ways to do this. See the [documentation](https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/podfile.rb#L82) and an [example Podfile](https://github.com/CocoaPods/CocoaPods/blob/master/examples/SSCatalog/Podfile) for more info.
 
-### Can I workaround ‘Duplicate Symbol’ errors with a static libraries?
+### Can I workaround ‘Duplicate Symbol’ errors with static libraries?
 
 This usually occurs when you’re using a closed-source third-party library that includes a common dependency of your application. One brute-force workaround is to remove the dependency from the static library, as described [here](http://atnan.com/blog/2012/01/12/avoiding-duplicate-symbol-errors-during-linking-by-removing-classes-from-static-libraries)
 
 However, in general, the vendor should really prefix any dependencies it includes, so you don’t need to deal with it. When this happens, please contact the vendor and ask them to fix it on their side and use the above method as a temporary workaround.
 
-### I like to be able to browse the Pod’s source files in Xcode, why hide them outside of my project?
+### I like to be able to browse the Pods' source files in Xcode, why hide them outside of my project?
 
 Well, they are indeed kept outside of your application project, but these projects are combined in ‘workspaces’, a new feature that was introduced in [Xcode 4](http://developer.apple.com/library/ios/#featuredarticles/XcodeConcepts/Concept-Workspace.html). A workspace allows you to combine multiple projects and use it as if it were one.
 
@@ -33,10 +33,10 @@ Here’s an example of what it looks like, for your viewing pleasure:
 
 _Or try it yourself. This particular screenshot is taken from the ‘AFNetworking Mac Example’, which you can find in the [examples directory](https://github.com/CocoaPods/CocoaPods/tree/master/examples)._
 
-Finally, I have already heard from some people that this fits their company’s M.O., as they like to distribute their private libraries, to their clients, in the form of static libraries.
+Finally, I have already heard from some people that this fits their company’s M.O., as they like to distribute their private libraries to their clients in the form of static libraries.
 
 
-### Wouldn’t it be great if there were a website where I can go and, like, search for Pods?
+### Wouldn’t it be great if there were a website where I could go and, like, search for Pods?
 
 Bien sûr! [Here it is!](http://www.cocoapods.org/)
 
@@ -45,7 +45,7 @@ Bien sûr! [Here it is!](http://www.cocoapods.org/)
 
 Instead of starting out with a more complex server and client architecture, we want to keep things as simple as possible, for as long as possible. This is a good thing, because it allows us to move forward and focus on the more pressing issues first.
 
-Unlike the Ruby community, the Objective-C community has a much longer commercial culture, with which come lots of private libraries and/or forks. Trying to get people to adopt a new way to deal with their dependencies is a lot easier if it caters to them. Want to setup a private spec repo (or just separated from the CocoaPods one)?
+Unlike the Ruby community, the Objective-C community has a much longer commercial culture, with which comes lots of private libraries and/or forks. Trying to get people to adopt a new way to deal with their dependencies is a lot easier if it caters to them. Want to set up a private spec repo (or just separated from the CocoaPods one)?
 
     $ cd ~/.cocoapods
     $ mkdir my-spec-repo
@@ -64,10 +64,10 @@ Finally, once many people use it and we start to clearly see the way in which th
 
 ### I hear ARC is all the rage, but that mixing code can be tricky. So can I use ARC and non-ARC apps and libraries together?
 
-Sure thing! First of all, because the Pods are in a separate project, it does not matter wether or not you application uses ARC. Second, the Pods project does not enable ARC by default, but any Pod that [specifies that it needs ARC in its podspec](https://github.com/CocoaPods/Specs/blob/master/MTZoomWindow/0.5/MTZoomWindow.podspec#L17) will get an extra compile option on its source files: `-fobjc-arc`. This will compile that specific file **only** with ARC support.
+Sure thing! First of all, because the Pods are in a separate project, it does not matter whether your application uses ARC. Second, the Pods project does not enable ARC by default, but any Pod that [specifies that it needs ARC in its podspec](https://github.com/CocoaPods/Specs/blob/master/MTZoomWindow/0.5/MTZoomWindow.podspec#L17) will get an extra compile option on its source files: `-fobjc-arc`. This will compile that specific file **only** with ARC support.
 
 
-### I’m a developer and want to make my library available through CocoaPods. What do I do?
+### I’m a developer, and I want to make my library available through CocoaPods. What do I do?
 
 1. Create [a podspec](https://github.com/CocoaPods/CocoaPods/wiki/A-pod-specification). CocoaPods can create a stub for you.
 
@@ -75,7 +75,7 @@ Sure thing! First of all, because the Pods are in a separate project, it does no
          $ edit MyPod.podspec
          $ pod spec lint MyPod.podspec
 
-2. Once you've verified that the spec produces a usable result, by testing it out with a [Podfile](A-Podfile) in your (example) application, [create a ticket](https://github.com/CocoaPods/CocoaPods/issues) and upload the Pod. If you're familiar with Git you can also fork the [CocoaPods specs repository](https://github.com/CocoaPods/Specs) and send a pull request. We really love contributions and we’ll give you push access to push new releases at your own leisure.
+2. Once you've verified that the spec produces a usable result by testing it out with a [Podfile](A-Podfile) in your (example) application, [create a ticket](https://github.com/CocoaPods/CocoaPods/issues) and upload the Pod. If you're familiar with Git, you can also fork the [CocoaPods specs repository](https://github.com/CocoaPods/Specs) and send a pull request. We really love contributions and we’ll give you push access to push new releases at your own leisure.
 
 3. Pop the champagne.
 
