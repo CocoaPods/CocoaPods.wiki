@@ -31,7 +31,6 @@ Welcome to the CocoaPods wiki!
 
 ## Ancillary Features
 
-* [[Documentation]]
 * [[Acknowledgements]]
 
 ## Development
