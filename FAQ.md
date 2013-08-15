@@ -84,6 +84,6 @@ Sure thing! First of all, because the Pods are in a separate project, it does no
 
 Right on!
 
-All CocoaPods development happens on GitHub, there is a repository for [CocoaPods](https://github.com/CocoaPods/CocoaPods) and one for the [CocoaPods specs](https://github.com/CocoaPods/Specs). Contributing patches or Pods is really easy and gratifying. You even get push access when one of your specs or patches is accepted.
+All CocoaPods development happens on GitHub, there is a repository for [CocoaPods](https://github.com/CocoaPods/CocoaPods) and one for the [CocoaPods specs](https://github.com/CocoaPods/Specs). Contributing patches or Pods is really easy and gratifying. 
 
 You can find a guide to setting up a development environment [here](https://github.com/CocoaPods/CocoaPods/wiki/Setting-up-for-development-on-CocoaPods) on this very wiki.
