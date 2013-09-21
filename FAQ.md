@@ -47,7 +47,7 @@ Instead of starting out with a more complex server and client architecture, we w
 
 Unlike the Ruby community, the Objective-C community has a much longer commercial culture, with which comes lots of private libraries and/or forks. Trying to get people to adopt a new way to deal with their dependencies is a lot easier if it caters to them. Want to set up a private spec repo (or just separated from the CocoaPods one)?
 
-    $ cd ~/.cocoapods
+    $ cd ~/.cocoapods/repos
     $ mkdir my-spec-repo
     $ cd my-spec-repo
     $ git init
@@ -56,7 +56,7 @@ Done.
 
 If the repo is shared, you only have to do:
 
-    $ cd ~/.cocoapods
+    $ cd ~/.cocoapods/repos
     $ git clone our-spec-repo
 
 Finally, once many people use it and we start to clearly see the way in which this could be improved (or maybe not at all), then we can easily add it because of our lean basis.
