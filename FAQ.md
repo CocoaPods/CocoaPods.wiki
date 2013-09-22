@@ -13,7 +13,7 @@ Good first question. As a matter of fact we do.
 
 ### Can I donate to the project?
 
-Please refer to the dedicated page on this topic: [[Why we do not accept donations, but do accept sponsorship.]]
+Please refer to the dedicated page on this topic: [[Why we do not accept donations]]
 
 
 ### Can I install the bleeding edge version of a Pod?
