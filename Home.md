@@ -42,6 +42,7 @@ Welcome to the CocoaPods wiki!
 
 ## More resources
 * [[FAQ]]
+* [[Why we do not accept donations, but do accept sponsorship.]]
 * [[Common Misconceptions]]
 * [[Third-party content regarding CocoaPods]]
 * [[Make your text editor recognize the CocoaPods files]]
