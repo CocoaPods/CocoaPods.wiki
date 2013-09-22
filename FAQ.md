@@ -11,6 +11,11 @@ Good first question. As a matter of fact we do.
 2. Improve library discoverability and engagement by providing an ecosystem that facilitates this.
 
 
+### Can I donate to the project?
+
+Please refer to the dedicated page on this topic: [[Why we do not accept donations, but do accept sponsorship.]]
+
+
 ### Can I install the bleeding edge version of a Pod?
 
 Definitely. There are several ways to do this. See the [documentation](https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/podfile.rb#L82) and an [example Podfile](https://github.com/CocoaPods/CocoaPods/blob/master/examples/SSCatalog/Podfile) for more info.
