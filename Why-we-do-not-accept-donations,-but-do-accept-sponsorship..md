@@ -4,7 +4,7 @@ The slightly longer version is a combination of factors:
 
 1. We are passionate about sharing. This means that we _will_ spend time on CocoaPods in our spare-time, even when that is not of immediate financial benefit to us (as described in point 2), but we _do_ get pleasure from working on something that can improve our small piece of the universe, without expecting any financial gains.
 
-   It is important to note, though, that the reason we have the opportunity to enjoy this form of spiritual fulfilment is only possible because we’re in well enough financial positions to be able to do this for free. I’m very much aware that some people are in much less fortunate positions and OSS donations are a real source of income.
+   It is important to note, though, that the reason we have the opportunity to enjoy this form of spiritual fulfilment is only possible because we’re in well enough financial positions to be able to do this for free. We’re very much aware that some people are in much less fortunate positions and OSS donations are a real source of income.
 
 2. In principle, we use CocoaPods for our paid work and as such spend time on improving it during work hours. Normally you should still invoice a client for setting up a project, so if that time is usually diminished, the times where we _do_ have to spend some time on CocoaPods for a specific project is balanced out and usually tilts in favour of the client.
 
@@ -12,7 +12,7 @@ The slightly longer version is a combination of factors:
 
 5. Financial donations _do_ add a feeling of responsibility, for some, _without_ the financial compensation we would normally offset that with. I.e. our hourly rates for contracting work would be much higher than a typical donation. The reason we do not want to add such feelings of responsibility is that it’s important for us, in the globally connected, fast-paced world we live in, to be able to say “not now, I feel like doing something completely different”. Burnout is something that can hit prolific open-source people pretty fast and we need to actively counteract that.
 
-So what _can_ you do?
+### So what _can_ you do?
 
 1. Helping out with CocoaPods comes in many forms. For those that are not able to help out with (Ruby) code issues, there are still ways to do so. Writing documentation and triaging tickets before they get to us are probably the most helpful in the sense of relieving us from financial ‘losses’, as they save us a whole lot of time.
 
