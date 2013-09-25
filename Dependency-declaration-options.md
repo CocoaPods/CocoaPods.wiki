@@ -49,6 +49,14 @@ To use the `master` branch of the repo:
   pod 'AFNetworking', :git => 'https://github.com/gowalla/AFNetworking.git'
 ```
 
+To specify a specific branch of the repo:
+
+To use the `master` branch of the repo:
+
+``` ruby
+  pod 'AFNetworking', :git => 'https://github.com/gowalla/AFNetworking.git', :branch=>'mybranch'
+```
+
 Or specify a commit:
 
 ``` ruby 
