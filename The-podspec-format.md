@@ -50,6 +50,8 @@ source                 | yes      | The location from where the source should be
 header_mappings_dir    | no       | If not provided the headers files are flattened. Otherwise if a directory is provided the folder structure is preserved from it.
 prefix_header_contents | no       | Any content to inject in the prefix header of the pod project.
 prefix_header_file     | no       | A file to inject in the prefix header of the pod project.
+vendored_libraries     | no       | A static library to include in the target
+vendored_frameworks    | no       | A `.framework` to include in the target
 
 
 ## First defined attributes.
