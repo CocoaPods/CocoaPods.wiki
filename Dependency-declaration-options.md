@@ -81,8 +81,8 @@ repo. Consider, for instance, a podspec available via HTTP:
 
 ### For a library without any available podspecs
 
-Finally, if no man alive has created a podspec, for the library you want
-to use, yet, you will have to specify the library yourself.
+Finally, if no human being has created a podspec for the library you want
+to use, yet, you will have to specify the podspec yourself.
 
 We encourage creating the podspec yourself and referring to it using the :podspec option in your podfile. You can then optionally submit this to the [Cocoapods/Specs](https://github.com/CocoaPods/Specs) repository. 
 
