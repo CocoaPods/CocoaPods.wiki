@@ -32,7 +32,7 @@ Welcome to the CocoaPods wiki!
 ## Ancillary Features
 
 * [[Acknowledgements]]
-* [[Make CocoaPods generate ASCII-format xcodeproj files]] with xctool
+* Make CocoaPods [[Generate ASCII-format xcodeproj]] with xctool
 
 ## Development
 
