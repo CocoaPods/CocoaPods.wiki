@@ -16,8 +16,8 @@
 6. Defines a dependency of the library itself, with a version requirement
    of 1.4 through 1.9.
 
-See the [existing specs][spec-repo] and the [example PodSpec file][example] for a full list of the available
+See the [existing specs][spec-repo] and some [example PodSpec files][example] for a full list of the available
 attributes and more detailed information.
 
 [spec-repo]: https://github.com/CocoaPods/Specs
-[example]: https://github.com/CocoaPods/CocoaPods/blob/master/examples/Example.podspec
+[example]: https://github.com/CocoaPods/CocoaPods/wiki/Examples-of-specifications
