@@ -26,6 +26,8 @@
         $ rake spec
         $ rake examples:build
 
+    To be able to run all the tests you also need mercurial to be installed on your machine (`brew install hg`).
+
 4. Start kicker, which will run the specs relevant to the files you update.
 
         $ kicker -c
