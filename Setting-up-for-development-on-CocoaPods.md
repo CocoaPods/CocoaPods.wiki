@@ -11,12 +11,14 @@
 
         $ echo "rvm use --create ruby-1.9.3-p194@cocoapods" > .rvmrc
         $ echo ".rvmrc" >> .git/info/exclude
-        $ cd .. && cd -   # to reload rvm config. follow rvm instructions
+        $ cd .. && cd -   # to reload rvm config. follow dvm instructions
+        $ bundle install
         $ rake bootstrap # init/update git submodules and install dependencies using this task
 
       Otherwise:
 
         $ sudo gem install bundler # if it's not already installed
+        $ bundle install
         $ rake bootstrap # init/update git submodules and install dependencies using this task
 
 3. Verify that all specs pass and all examples build. (See rake -T for other tasks.)
