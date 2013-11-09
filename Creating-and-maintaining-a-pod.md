@@ -38,7 +38,7 @@ You can also lint the pod against the files of its directory:
 
 ```shell
 $ cd ~/code/Pods/NAME
-$ pod spec lint --local
+$ pod lib lint
 ```
 
 ### Release
