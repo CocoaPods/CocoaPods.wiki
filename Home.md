@@ -1,50 +1,43 @@
-Welcome to the CocoaPods wiki!
+Welcome to the CocoaPods wiki, this is mainly an index for the [guides](http://guides.cocoapods.org).
 
 ## Getting Started
 
-* [[A Podfile]]
-* [[Creating a project that uses CocoaPods]]
+* [Getting Started](http://guides.cocoapods.org/using/using-cocoapods.html)
+* [The Podfile](http://guides.cocoapods.org/using/the-podfile.html)
 
 ## Workflows
 
 * [[Dependency version workflow]]
-* [[Working on a Pod]]
-* [[Creating and maintaining a Pod]]
+* [Making a CocoaPod](http://guides.cocoapods.org/making/making-a-cocoapod.html)
 
 ## Advanced
 
 ### Podfile
-* [[Dependency declaration options]]
+* [Reference](http://guides.cocoapods.org/syntax/podfile.html)
 
 ### Specifications
-* [[A pod specification]]
-* [[The podspec format]]
-* [[Examples of specifications]]
-* [[Specification deprecated attributes]]
-* [[Changing your local CocoaPods for new versions]]
-* [[Sharing pod specifications with yourself and the world]]
-* [[Transition guide]]
+* [Example Podspecs](http://guides.cocoapods.org/making/specs-and-specs-repo.html#examples-of-specifications)
+* [The Podspec Reference](http://guides.cocoapods.org/syntax/podspec.html)
+* [Sharing pod specifications with yourself and the world](http://guides.cocoapods.org/making/specs-and-specs-repo.html#how-does-the-specs-repo-work?)
+* [Transition guide](http://guides.cocoapods.org/using/using-cocoapods.html#switching-from-submodules-to-cocoapods)
 
 ### Specification Repositories
-* [[Working with repositories]]
-* [[Contributing to the master repo]]
+* [Working with private repositories](http://guides.cocoapods.org/making/private-cocoapods.html)
+* [Contributing to the master repo](http://guides.cocoapods.org/making/specs-and-specs-repo.html#how-does-the-specs-repo-work?)
 
 ## Ancillary Features
 
-* [[Acknowledgements]]
-* Make CocoaPods [[Generate ASCII-format xcodeproj]] with xctool
+* [Acknowledgements](http://blog.cocoapods.org/Acknowledgements)
+* Make CocoaPods [Generate ASCII-format xcodeproj](http://guides.cocoapods.org/using/faq.html#“cocoapods-has-just-changed-my-entire-pbxproj,-what-gives?”) with xctool
 
-## Development
+## Development of CocoaPods the tool
 
-* [[Using the bleeding edge version of CocoaPods]]
-* [[Setting up for development on CocoaPods]]
-* [[Release process]]
-* [[Push access]]
+* [How to contribute](http://guides.cocoapods.org/contributing/contribute-to-cocoapods.html)
+* [Setting up for development on CocoaPods](http://guides.cocoapods.org/contributing/dev-environment.html)
+* [Release process](http://guides.cocoapods.org/contributing/release-process.html)
 
 ## More resources
-* [[FAQ]]
-* [[Why we do not accept donations]]
-* [[Common Misconceptions]]
+* [FAQ](http://guides.cocoapods.org/using/faq.html)
 * [[Third-party content regarding CocoaPods]]
 * [[Make your text editor recognize the CocoaPods files]]
 * The [README](https://github.com/CocoaPods/CocoaPods#readme)
