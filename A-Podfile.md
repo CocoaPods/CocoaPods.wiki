@@ -52,7 +52,7 @@ This file defines three targets:
 3. Target "test" which produces libPods-test.a. This target is declared as exclusive, so it includes _only_ dependencies declared inside target block - Kiwi.
 
 Some important details to take into consideration are:
-- Note, that cocoapods automatically links every target in the podfile with your project. For this reason the names of the targets should match. If for any reason you want to specify a target in your podfile with a    different name, you can set the `link_with` attribute:
+- Note that cocoapods automatically links every target in the podfile with your project. For this reason the names of the targets should match. If for any reason you want to specify a target in your podfile with a    different name, you can set the `link_with` attribute:
 
     ```ruby
     target :test, :exclusive => true do
@@ -61,7 +61,7 @@ Some important details to take into consideration are:
     ```
 
 - Targets, by default, are exclusive if their parent has a different platform.
-- The main target of the Podfile, is always linked with the first target of the final Project.
+- The main target of the Podfile is always linked with the first target of the final Project.
 
 
 ## A More Complex example
