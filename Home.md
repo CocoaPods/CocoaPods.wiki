@@ -7,7 +7,7 @@ Welcome to the CocoaPods wiki, this is mainly an index for the [guides](http://g
 
 ## Workflows
 
-* [[Dependency version workflow]]
+* [Dependency version workflow](http://guides.cocoapods.org/making/making-a-cocoapod.html#library-versioning)
 * [Making a CocoaPod](http://guides.cocoapods.org/making/making-a-cocoapod.html)
 
 ## Advanced
