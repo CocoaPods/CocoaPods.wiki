@@ -1,5 +1,12 @@
 * **KEEP IT SIMPLE, STUPID**
   Do not try to tackle **possible future issues** _until_ they come along. Do not tackle **existing current issues** when the issue is a corner case affecting **only a few people** _and_ the code required to fix it is more than a few simple lines. I.e. the benefit of the change has to outweigh the complexity required, that it adds to the code-base, to fix it.
-  
+
+
+* **Options are the work of the devil.**
+  This is _always_ true. You should try to strive for _less_ options, **never** more. When there’s the feeling that some functionality does not fit in the scope of any other existing option, then maybe those existing options need to be revisited first.
+
 * **Know required details _first_, then think of how to design and implement.**
   This means that you should **not** assume to know how a Xcode/compiler/linker issue works, but first manually verify how something works and be open sure to test out different approaches. A solution based on assumptions only is **not** acceptable, _ever_.  Once you have the data, only then decide the best course to take, always keeping the KISS principle in mind and thus choosing the simplest course.
+
+* **Implementation over discussion.**
+  Do not keep discussing to reach an implementation. Discussions often contain **assumptions** and just as often these **will be wrong**. At some point a bare bones implementation will make further discussion much easier. When doing this, do not feel like you need to have something polished to show to the team, because it should be possible to **throw away the code** without feeling bad about it.
