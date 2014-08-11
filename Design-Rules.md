@@ -1,5 +1,5 @@
 * **Listen for arguments in discussions, ignore feels.**
-  Ok, this is not a design rule, but we need to get this out of the way: Discussions need to be **direct** and **without bullshit**. Critique is the highest good in our OSS economy, so embrace it and try to stay away from defensive comments. We already have plenty of messages to read, so keeping it to functional (and as succinct as possible!) messages will ensure we don’t subconsciously start ignoring you for the amount of noise. It’s tough, but c’est la vie.
+  Ok, this is not a design rule, but we need to get this out of the way: Discussions need to be **direct** and **without bullshit**. Critique is the highest good in our OSS economy, so embrace it and try to stay away from defensive comments. We already have plenty of messages to read, so keeping it to functional (and as succinct as possible!) messages will ensure we don’t subconsciously start ignoring you for the amount of noise. It’s harsh, but c’est la vie.
 
 * **KEEP IT SIMPLE, STUPID**
   Do not try to tackle **possible future issues** _until_ they come along. Do not tackle **existing current issues** when the issue is a corner case affecting **only a few people** _and_ the code required to fix it is more than a few simple lines. I.e. the benefit of the change has to outweigh the complexity required, that it adds to the code-base, to fix it.
