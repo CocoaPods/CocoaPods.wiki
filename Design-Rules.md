@@ -1,0 +1,5 @@
+* **KEEP IT SIMPLE, STUPID**
+  Do not try to tackle possible future issues _until_ they come along. Do not tackle current issues when the issue is a corner case affecting only a few people _and_ the code required to fix it is more than a few simple lines. I.e. the benefit of the change has to outweigh the complexity required, that it adds to the code-base, to fix it.
+  
+* **Know required details first, then think of how to design and implement.**
+  This means that you should **not** assume to know how a Xcode/compiler/linker issue works, but first manually verify how something works and be open sure to test out different approaches. Once you have the data, only then decide the course to take, always following the KISS principle. A solution based on assumptions only is **not** acceptable, _ever_.
