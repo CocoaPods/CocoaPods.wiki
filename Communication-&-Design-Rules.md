@@ -11,7 +11,7 @@
 
 * **Keep asking “why?”. Really understand the reasoning behind a requirement before implementing.**
 
-* **Assume that somebody is not a native English speaker.**
+* **Assume that somebody is _not_ a native English speaker.**
   Things like ‘fuck’, ‘deserves a kneecapping’, might be totally friendly where you’re from, but the person you’re communicating with is probably not where you’re from.
 
 * **Avoid the use of emoji to convey if a message is well-intentioned.**
