@@ -12,7 +12,7 @@
 * **Keep asking “why?”. Really understand the reasoning behind a requirement before implementing.**
 
 * **Assume that somebody is _not_ a native English speaker.**
-  Things like ‘fuck’, ‘deserves a kneecapping’, might be totally friendly where you’re from, but the person you’re communicating with is probably not where you’re from.
+  Keep this in mind when somebody is not understanding your “clearly defined” sentences and re-phrase accordingly. Also, things like ‘fuck’, ‘deserves a kneecapping’, etc, might be totally friendly where you’re from, but the person you’re communicating with is probably not where you’re from and you might scare them.
 
 * **Avoid the use of emoji to convey if a message is well-intentioned.**
   Instead, don’t _ever_ write mean-**intended** messages. People might read mean-intention _into_ your message, but once you start adding emojis to clarify that this is not the case, then you might have a hard time if you _forget_ to add an emoji the next time. Instead, let’s assume we all have the same intent of improving the project.
