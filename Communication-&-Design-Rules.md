@@ -12,7 +12,7 @@
 * **Keep asking “why?”. Really understand the reasoning behind a requirement before implementing.**
 
 * **Avoid the use of emoji to convey if a message is well-intentioned.**
-  Instead, don’t ever write mean-**intended** messages. People might read mean-intention _into_ your message, but once you start adding emojis to clarify that this is not the case, then you might have a hard time if you _forget_ to add an emoji the next time. Instead, let’s assume we all have the same intent of improving the project.
+  Instead, don’t _ever_ write mean-**intended** messages and avoid sarcasm. People might read mean-intention _into_ your message, but once you start adding emojis to clarify that this is not the case, then you might have a hard time if you _forget_ to add an emoji the next time. Instead, let’s assume we all have the same intent of improving the project.
 
 # Design Rules
 
