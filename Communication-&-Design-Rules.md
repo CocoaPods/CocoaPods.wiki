@@ -9,6 +9,8 @@
 
 * **Use real-world static examples, don’t use variables like ‘foo’, or ‘bar’, or even ‘baz’.**
 
+* **Keep asking “why?”. Really understand the reasoning behind a requirement before implementing.**
+
 # Design Rules
 
 * **KEEP IT SIMPLE, STUPID**
