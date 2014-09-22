@@ -32,7 +32,7 @@
   Pretty closely related to the above ones, but possibly less obvious to people. Keeping things simple also means not pulling in new dependencies without thinking hard about how to otherwise solve the problem. When in doubt, remember “you do not need another queueing system”.
 
 * **User convenience trumps design principles such as avoiding code duplication (DRY)**
-  Unless it introduces _much much much_ more complexity than the convenience it provides, the user-experience should always be taken into account first. Avoiding code duplication is **not** a good enough reason in and of itself to divert the burden to the user of the program.
+  Unless it introduces **much much much** more complexity than the convenience it provides, the user-experience should _always_ be taken into account first. Avoiding code duplication is **not** a good enough reason in and of itself to divert the burden to the user of the program.
 
 * **Know required details _first_, then think of how to design and implement.**
   This means that you should **not** assume to know how a Xcode/compiler/linker issue works, but first manually verify how something works and be open sure to test out different approaches. A solution based on assumptions only is **not** acceptable, _ever_.  Once you have the data, only then decide the best course to take, always keeping the KISS principle in mind and thus choosing the simplest course.
