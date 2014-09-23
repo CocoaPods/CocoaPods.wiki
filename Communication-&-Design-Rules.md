@@ -7,7 +7,7 @@
 
 * **Be verbose where it increases clarity, don’t use acronyms.**
 
-* **Use real-world static examples, don’t use variables like ‘foo’, or ‘bar’, or even ‘baz’.**
+* **Use real-world static examples, don’t use variables like ‘shut’, ‘foo’, ‘bar’, or even ‘baz’.**
   Unless you are referring to somebody named ‘baz’, the context is people, and most people know who ‘baz’ is, symbols like these are not self-explanatory.
 
 * **Keep asking “why?”. Really understand the reasoning behind a requirement before implementing.**
