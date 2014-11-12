@@ -1,1 +1,1 @@
-This content has moved to [Guides - Pospec Syntax](http://guides.cocoapods.org/syntax/podspec.html).
+This content has moved to [Guides - Podspec Syntax](http://guides.cocoapods.org/syntax/podspec.html).
