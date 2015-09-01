@@ -4,6 +4,7 @@ Welcome to the CocoaPods wiki, this is mainly an index for the [guides](http://g
 
 * [Getting Started](http://guides.cocoapods.org/using/using-cocoapods.html)
 * [The Podfile](http://guides.cocoapods.org/using/the-podfile.html)
+* [Before you make an issue](https://github.com/CocoaPods/CocoaPods/wiki/Before-you-make-an-Issue)
 
 ## Workflows
 
