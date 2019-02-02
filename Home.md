@@ -28,7 +28,7 @@ Welcome to the CocoaPods wiki, this is mainly an index for the [guides](http://g
 
 ## Ancillary Features
 
-* [Acknowledgements](http://blog.cocoapods.org/Acknowledgements)
+* [Acknowledgements](https://github.com/CocoaPods/CocoaPods/wiki/Acknowledgements)
 * Make CocoaPods [Generate ASCII-format xcodeproj](http://guides.cocoapods.org/using/faq.html#“cocoapods-has-just-changed-my-entire-pbxproj,-what-gives?”) with xctool
 
 ## Development of CocoaPods the tool
